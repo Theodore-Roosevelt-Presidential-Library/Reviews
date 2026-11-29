@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "note": "Curated pull quotes for the public widget. Every quote is a verbatim substring of the review it came from — see collector/pullquotes.py. Remove one by deleting its object and running --rebuild.",
   "rejected_last_run": [
     {
@@ -63,11 +63,6 @@
       "offered": "the scenery surrounding the library is stunning."
     },
     {
-      "id": "tripadvisor-2026-10-26-94adbb44",
-      "reason": "length 246 outside 60-220",
-      "offered": "The library is located within Theodore Roosevelt National Park in Medora, North Dakota, so first you drive through the national park, enjoy the bison, prairie d"
-    },
-    {
       "id": "google-2026-10-26-38839332",
       "reason": "length 56 outside 60-220",
       "offered": "Lots to see.  Plenty of interactive for adults and kids."
@@ -83,9 +78,14 @@
       "offered": "The flow was well planned and kids will not be bored."
     },
     {
+      "id": "google-2026-10-16-a49f91aa",
+      "reason": "length 30 outside 60-220",
+      "offered": "One of highlights of our trip."
+    },
+    {
       "id": "google-2026-10-15-b22a1421",
-      "reason": "length 55 outside 60-220",
-      "offered": "What a cool place! Loved it! I will definitely be back."
+      "reason": "length 28 outside 60-220",
+      "offered": "What a cool place! Loved it!"
     },
     {
       "id": "google-2026-10-14-cb52c015",
@@ -101,11 +101,11 @@
   "cut_by_critic_last_run": [
     {
       "quote": "It was informative, interactive, fun, wonderful greeters, everything was perfect!",
-      "reason": "Mentions 'wonderful greeters' which names staff members, violating guidelines."
+      "reason": "Mentions 'wonderful greeters' which names staff members."
     },
     {
       "quote": "My entry time was at 1:30pm on a Saturday, and I stayed inside until 4:10pm, then explored the rooftop gardens and trail, and the boardwalk trail.",
-      "reason": "Mentions specific entry time and duration of visit, which is akin to mentioning registration or timing details."
+      "reason": "Mentions entry time and duration of visit, which relates to timing details."
     },
     {
       "quote": "We especially enjoyed the computer generated hollow gram of TR that U could as him questions and he would reply !",
@@ -113,39 +113,31 @@
     },
     {
       "quote": "Kids and adults had so much fun. We could have spent another 2 hours there if we wanted!",
-      "reason": "Mentions hypothetical extended visit time, which is similar to mentioning timing details."
+      "reason": "Mentions hypothetical length of stay, which relates to timing."
     },
     {
       "quote": "Full of lots of information as well as artifacts, interactive activities that seem to appeal to adults and kids, and a good restaurant for lunch or a snack while you are there.",
-      "reason": "Mentions a restaurant and food options, which is not allowed."
-    },
-    {
-      "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
-      "reason": "Mentions 'featuring their own faces' which implies photographs of visitors, not allowed."
-    },
-    {
-      "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
-      "reason": "Mentions 'featuring their own faces' which implies photographs of visitors, not allowed."
+      "reason": "Mentions restaurant and food, which is outside allowed content."
     },
     {
       "quote": "So many families and school kids were there to absorb and participate since teacher conferences were going on in area districts.",
-      "reason": "Mentions school kids and teacher conferences, which is generic and not compelling for a stranger to visit."
+      "reason": "Mentions external events (teacher conferences) not related to the library experience."
     },
     {
       "quote": "Artificial intelligence Roosevelt exhibit lets you ask him questions and makes photos of you in the time period.",
-      "reason": "Mentions making photos of visitors, which is not allowed."
+      "reason": "Mentions photos of visitors, which is disallowed."
     },
     {
       "quote": "LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
-      "reason": "Contains multiple spelling errors and typos ('TOGRAPHY', 'EXCIBITS'), also mentions asking Roosevelt questions but errors are disqualifying."
+      "reason": "Contains spelling errors ('TOGRAPHY', 'EXCIBITS') and mentions asking Roosevelt questions which is allowed but spelling errors cause rejection."
+    },
+    {
+      "quote": "Between the scenic loop drive, and a visit to the new TR presidential library, your days will be filled.",
+      "reason": "Generic praise mentioning scenic loop drive, not specific to the library."
     },
     {
       "quote": "I didn’t think I would like it but it was so much fun. Interactive and entertaining.",
-      "reason": "Contains hedging ('I didn’t think I would like it but...'), which is not allowed."
-    },
-    {
-      "quote": "Very beautiful; Very interactive; great seating throughout the building; food available; best be ready to walk a lot!",
-      "reason": "Mentions food availability and walking a lot, which is generic and includes info about amenities not allowed."
+      "reason": "Contains mild hedging ('I didn’t think I would like it')."
     }
   ],
   "quotes": [
