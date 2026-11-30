@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "note": "Curated pull quotes for the public widget. Every quote is a verbatim substring of the review it came from — see collector/pullquotes.py. Remove one by deleting its object and running --rebuild.",
   "rejected_last_run": [
     {
@@ -63,6 +63,11 @@
       "offered": "the scenery surrounding the library is stunning."
     },
     {
+      "id": "tripadvisor-2026-10-26-94adbb44",
+      "reason": "length 246 outside 60-220",
+      "offered": "The library is located within Theodore Roosevelt National Park in Medora, North Dakota, so first you drive through the national park, enjoy the bison, prairie d"
+    },
+    {
       "id": "google-2026-10-26-38839332",
       "reason": "length 56 outside 60-220",
       "offered": "Lots to see.  Plenty of interactive for adults and kids."
@@ -101,27 +106,27 @@
   "cut_by_critic_last_run": [
     {
       "quote": "It was informative, interactive, fun, wonderful greeters, everything was perfect!",
-      "reason": "Mentions 'wonderful greeters' which names staff members."
+      "reason": "Contains generic praise and mentions staff (greeters)."
     },
     {
       "quote": "My entry time was at 1:30pm on a Saturday, and I stayed inside until 4:10pm, then explored the rooftop gardens and trail, and the boardwalk trail.",
-      "reason": "Mentions entry time and duration of visit, which relates to timing details."
+      "reason": "Mentions entry time and visit duration, which relates to registration or timing."
     },
     {
       "quote": "We especially enjoyed the computer generated hollow gram of TR that U could as him questions and he would reply !",
-      "reason": "Contains spelling errors ('hollow gram' instead of hologram, 'U' instead of you)."
+      "reason": "Contains spelling errors ('hollow gram', 'U', 'as him')."
     },
     {
       "quote": "Kids and adults had so much fun. We could have spent another 2 hours there if we wanted!",
-      "reason": "Mentions hypothetical length of stay, which relates to timing."
+      "reason": "Mentions duration of visit ('another 2 hours'), which relates to timing."
     },
     {
       "quote": "Full of lots of information as well as artifacts, interactive activities that seem to appeal to adults and kids, and a good restaurant for lunch or a snack while you are there.",
-      "reason": "Mentions restaurant and food, which is outside allowed content."
+      "reason": "Mentions restaurant and food, which is outside scope."
     },
     {
       "quote": "So many families and school kids were there to absorb and participate since teacher conferences were going on in area districts.",
-      "reason": "Mentions external events (teacher conferences) not related to the library experience."
+      "reason": "Mentions external events (teacher conferences) not relevant to the library experience."
     },
     {
       "quote": "Artificial intelligence Roosevelt exhibit lets you ask him questions and makes photos of you in the time period.",
@@ -129,15 +134,19 @@
     },
     {
       "quote": "LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
-      "reason": "Contains spelling errors ('TOGRAPHY', 'EXCIBITS') and mentions asking Roosevelt questions which is allowed but spelling errors cause rejection."
+      "reason": "Contains spelling errors and typos (TOGRAPHY, EXCIBITS)."
     },
     {
-      "quote": "Between the scenic loop drive, and a visit to the new TR presidential library, your days will be filled.",
-      "reason": "Generic praise mentioning scenic loop drive, not specific to the library."
+      "quote": "Truly, one of the most complete National Park experiences obe could have.",
+      "reason": "Contains a typo ('obe' instead of 'one')."
     },
     {
       "quote": "I didn’t think I would like it but it was so much fun. Interactive and entertaining.",
-      "reason": "Contains mild hedging ('I didn’t think I would like it')."
+      "reason": "Contains a mild hedging phrase ('I didn’t think I would like it')."
+    },
+    {
+      "quote": "Very beautiful; Very interactive; great seating throughout the building; food available; best be ready to walk a lot!",
+      "reason": "Mentions food availability and walking, which is not relevant promotional content."
     }
   ],
   "quotes": [
