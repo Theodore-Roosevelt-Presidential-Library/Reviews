@@ -251,6 +251,24 @@ def main():
                for r in reviews if not to_date(r.get("date"))]
 
     rated_all = [r["rating"] for r in reviews if r.get("rating")]
+
+    # Year to date, alongside the same stretch of the prior year so the tile can say
+    # how this year compares once there is a prior year to compare with.
+    ytd_start = date(today_.year, 1, 1)
+    try:
+        prior_end = today_.replace(year=today_.year - 1)
+    except ValueError:  # Feb 29
+        prior_end = today_.replace(year=today_.year - 1, day=28)
+    ytd_cur = window_stats(reviews, ytd_start, today_)
+    ytd_prior = window_stats(reviews, date(today_.year - 1, 1, 1), prior_end)
+    ytd = {
+        "year": today_.year,
+        "range": [ytd_start.isoformat(), today_.isoformat()],
+        "prior_range": [date(today_.year - 1, 1, 1).isoformat(), prior_end.isoformat()],
+        "current": ytd_cur,
+        "prior": ytd_prior,
+        "delta": delta(ytd_cur, ytd_prior),
+    }
     payload = {
         "generated": today_.isoformat(),
         "entity": CONFIG["entity"]["name"],
@@ -268,6 +286,7 @@ def main():
             "by_source": dict(Counter(r["source"] for r in reviews)),
             "unanswered": sum(1 for r in reviews if not r.get("responded")),
         },
+        "ytd": ytd,
         "sources": {k: {"label": v["label"], "reply_url": v.get("reply_url"),
                         "listing_url": v.get("listing_url")}
                     for k, v in CONFIG["sources"].items()},

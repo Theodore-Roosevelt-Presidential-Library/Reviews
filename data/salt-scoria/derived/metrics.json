@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "entity": "Salt+Scoria",
   "excluded_from_windows": {
     "count": 0,
@@ -21,6 +21,75 @@
       "google": 32
     },
     "unanswered": 0
+  },
+  "ytd": {
+    "year": 2026,
+    "range": [
+      "2026-01-01",
+      "2026-12-02"
+    ],
+    "prior_range": [
+      "2025-01-01",
+      "2025-12-02"
+    ],
+    "current": {
+      "count": 32,
+      "rated_count": 32,
+      "average": 3.38,
+      "distribution": {
+        "1": 8,
+        "2": 5,
+        "3": 2,
+        "4": 1,
+        "5": 16
+      },
+      "pct_5_star": 50.0,
+      "pct_low": 46.9,
+      "by_source": {
+        "google": 32
+      },
+      "sentiment": {
+        "negative": 12,
+        "positive_with_criticism": 3,
+        "positive": 17
+      },
+      "themes": {
+        "food_quality": 23,
+        "menu_range": 8,
+        "service": 8,
+        "value": 7,
+        "wait_time": 4,
+        "atmosphere": 3,
+        "hours": 1,
+        "dietary_needs": 1,
+        "indigenous_menu": 1
+      },
+      "unanswered": 0
+    },
+    "prior": {
+      "count": 0,
+      "rated_count": 0,
+      "average": null,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "pct_5_star": null,
+      "pct_low": null,
+      "by_source": {},
+      "sentiment": {},
+      "themes": {},
+      "unanswered": 0
+    },
+    "delta": {
+      "count": 32,
+      "average": null,
+      "pct_5_star": null,
+      "pct_low": null
+    }
   },
   "sources": {
     "google": {
@@ -55,12 +124,12 @@
     "7": {
       "days": 7,
       "range": [
-        "2026-11-25",
-        "2026-12-01"
+        "2026-11-26",
+        "2026-12-02"
       ],
       "prior_range": [
-        "2026-11-18",
-        "2026-11-24"
+        "2026-11-19",
+        "2026-11-25"
       ],
       "current": {
         "count": 0,
@@ -109,12 +178,12 @@
     "30": {
       "days": 30,
       "range": [
-        "2026-11-02",
-        "2026-12-01"
+        "2026-11-03",
+        "2026-12-02"
       ],
       "prior_range": [
-        "2026-10-03",
-        "2026-11-01"
+        "2026-10-04",
+        "2026-11-02"
       ],
       "current": {
         "count": 2,
@@ -188,12 +257,12 @@
     "60": {
       "days": 60,
       "range": [
-        "2026-10-03",
-        "2026-12-01"
+        "2026-10-04",
+        "2026-12-02"
       ],
       "prior_range": [
-        "2026-08-04",
-        "2026-10-02"
+        "2026-08-05",
+        "2026-10-03"
       ],
       "current": {
         "count": 4,
@@ -313,12 +382,12 @@
     "90": {
       "days": 90,
       "range": [
-        "2026-09-03",
-        "2026-12-01"
+        "2026-09-04",
+        "2026-12-02"
       ],
       "prior_range": [
-        "2026-06-05",
-        "2026-09-02"
+        "2026-06-06",
+        "2026-09-03"
       ],
       "current": {
         "count": 12,
@@ -446,13 +515,6 @@
   "triage": [],
   "closed_without_reply": [],
   "series": [
-    {
-      "date": "2026-06-04",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": null,
-      "trailing_30_count": 0
-    },
     {
       "date": "2026-06-05",
       "count": 0,
@@ -1712,6 +1774,13 @@
       "average": null,
       "trailing_30_average": 2.0,
       "trailing_30_count": 3
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 1.5,
+      "trailing_30_count": 2
     }
   ],
   "sla": {

@@ -318,6 +318,12 @@ tr.is-active > td:first-child { box-shadow: inset 3px 0 0 var(--color-brand); }
 .kpi-delta.good { background: var(--color-good-bg); color: var(--color-good); }
 .kpi-delta.bad  { background: var(--color-bad-bg);  color: var(--color-bad); }
 .kpi-delta.neutral { background: var(--color-bg-subtle); color: var(--color-ink-soft); }
+.totals-wrap { margin-top: 18px; }
+.kpi-group-label {
+  font-size: 11px; color: var(--color-muted); text-transform: uppercase;
+  letter-spacing: .05em; font-weight: 700; margin: 0 0 8px;
+}
+.kpi-group-label span { font-weight: 500; text-transform: none; letter-spacing: 0; }
 
 /* -------- Tables -------- */
 table { width: 100%; border-collapse: collapse; font-size: 13.5px; }

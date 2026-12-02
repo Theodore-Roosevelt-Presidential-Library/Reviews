@@ -425,12 +425,42 @@
       ['Reviews', c.count, deltaPill(d.count), false],
       ['5-star share', c.pct_5_star == null ? "—" : c.pct_5_star + "%", deltaPill(d.pct_5_star, { suffix: " pts" }), false],
       ['3★ or below', c.pct_low == null ? "—" : c.pct_low + "%", deltaPill(d.pct_low, { invert: true, suffix: " pts" }), false],
-      ['Awaiting reply', M.triage.length, '<span class="kpi-delta ' + (overdue ? "bad" : "neutral") + '">' + overdue + " past SLA</span>", overdue > 0],
-      ['All time', M.all_time.average == null ? "—" : M.all_time.average, '<span class="kpi-delta neutral">' + M.all_time.count + " reviews</span>", false]
-    ].map(function (k) {
-      return '<div class="kpi-tile"><div class="kpi-label">' + k[0] + "</div>" +
-        '<div class="kpi-value' + (k[3] ? " is-bad" : "") + '">' + k[1] + "</div>" + k[2] + "</div>";
-    }).join("");
+      ['Awaiting reply', M.triage.length, '<span class="kpi-delta ' + (overdue ? "bad" : "neutral") + '">' + overdue + " past SLA</span>", overdue > 0]
+    ].map(kpiTile).join("");
+    renderTotals();
+  }
+
+  function kpiTile(k) {
+    return '<div class="kpi-tile"><div class="kpi-label">' + k[0] + "</div>" +
+      '<div class="kpi-value' + (k[3] ? " is-bad" : "") + '">' + k[1] + "</div>" + k[2] + "</div>";
+  }
+
+  /* Cumulative totals: all time and year to date. Fixed figures, so they sit apart from
+     the period tiles and ignore the Period filter. */
+  function renderTotals() {
+    var host = $("kpis-total"), wrap = $("totals-wrap");
+    if (!host) return;
+    var a = M.all_time, y = M.ytd;
+    var fmtAvg = function (v) { return v == null ? "—" : Number(v).toFixed(2); };
+    var fmtN = function (v) { return (v || 0).toLocaleString("en-US"); };
+    var neutral = function (t) { return '<span class="kpi-delta neutral">' + t + "</span>"; };
+    var tiles = [
+      ["Reviews · all time", fmtN(a.count), neutral("since listings began"), false],
+      ["Rating · all time", fmtAvg(a.average), neutral(fmtN(a.rated_count) + " rated"), false]
+    ];
+    if (y) {
+      var c = y.current, hasPrior = y.prior && y.prior.count > 0;
+      tiles.push(
+        ["Reviews · " + y.year + " YTD", fmtN(c.count),
+          hasPrior ? deltaPill(y.delta.count, { suffix: " vs " + (y.year - 1) })
+                   : neutral("no prior year to compare"), false],
+        ["Rating · " + y.year + " YTD", fmtAvg(c.average),
+          hasPrior ? deltaPill(y.delta.average, { suffix: " vs " + (y.year - 1) })
+                   : neutral(fmtN(c.rated_count) + " rated"), false]
+      );
+    }
+    host.innerHTML = tiles.map(kpiTile).join("");
+    if (wrap) wrap.hidden = a.count === 0;
   }
 
   function renderMix() {
