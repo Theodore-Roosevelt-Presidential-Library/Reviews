@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "entity": "Salt+Scoria",
   "excluded_from_windows": {
     "count": 0,
@@ -20,17 +20,17 @@
     "by_source": {
       "google": 33
     },
-    "unanswered": 1
+    "unanswered": 0
   },
   "ytd": {
     "year": 2026,
     "range": [
       "2026-01-01",
-      "2026-12-04"
+      "2026-12-05"
     ],
     "prior_range": [
       "2025-01-01",
-      "2025-12-04"
+      "2025-12-05"
     ],
     "current": {
       "count": 33,
@@ -64,7 +64,7 @@
         "dietary_needs": 1,
         "indigenous_menu": 1
       },
-      "unanswered": 1
+      "unanswered": 0
     },
     "prior": {
       "count": 0,
@@ -124,12 +124,12 @@
     "7": {
       "days": 7,
       "range": [
-        "2026-11-28",
-        "2026-12-04"
+        "2026-11-29",
+        "2026-12-05"
       ],
       "prior_range": [
-        "2026-11-21",
-        "2026-11-27"
+        "2026-11-22",
+        "2026-11-28"
       ],
       "current": {
         "count": 1,
@@ -153,7 +153,7 @@
         "themes": {
           "food_quality": 1
         },
-        "unanswered": 1
+        "unanswered": 0
       },
       "prior": {
         "count": 0,
@@ -184,12 +184,12 @@
     "30": {
       "days": 30,
       "range": [
-        "2026-11-05",
-        "2026-12-04"
+        "2026-11-06",
+        "2026-12-05"
       ],
       "prior_range": [
-        "2026-10-06",
-        "2026-11-04"
+        "2026-10-07",
+        "2026-11-05"
       ],
       "current": {
         "count": 3,
@@ -214,7 +214,7 @@
         "themes": {
           "food_quality": 2
         },
-        "unanswered": 1
+        "unanswered": 0
       },
       "prior": {
         "count": 2,
@@ -272,12 +272,12 @@
     "60": {
       "days": 60,
       "range": [
-        "2026-10-06",
-        "2026-12-04"
+        "2026-10-07",
+        "2026-12-05"
       ],
       "prior_range": [
-        "2026-08-07",
-        "2026-10-05"
+        "2026-08-08",
+        "2026-10-06"
       ],
       "current": {
         "count": 5,
@@ -306,7 +306,7 @@
           "value": 1,
           "service": 1
         },
-        "unanswered": 1
+        "unanswered": 0
       },
       "prior": {
         "count": 16,
@@ -398,12 +398,12 @@
     "90": {
       "days": 90,
       "range": [
-        "2026-09-06",
-        "2026-12-04"
+        "2026-09-07",
+        "2026-12-05"
       ],
       "prior_range": [
-        "2026-06-08",
-        "2026-09-05"
+        "2026-06-09",
+        "2026-09-06"
       ],
       "current": {
         "count": 11,
@@ -434,7 +434,7 @@
           "value": 1,
           "atmosphere": 1
         },
-        "unanswered": 1
+        "unanswered": 0
       },
       "prior": {
         "count": 22,
@@ -531,13 +531,6 @@
   "triage": [],
   "closed_without_reply": [],
   "series": [
-    {
-      "date": "2026-06-07",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": null,
-      "trailing_30_count": 0
-    },
     {
       "date": "2026-06-08",
       "count": 0,
@@ -1793,6 +1786,13 @@
     },
     {
       "date": "2026-12-04",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 2.67,
+      "trailing_30_count": 3
+    },
+    {
+      "date": "2026-12-05",
       "count": 0,
       "average": null,
       "trailing_30_average": 2.67,

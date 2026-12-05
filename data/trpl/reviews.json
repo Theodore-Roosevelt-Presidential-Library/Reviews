@@ -2,8 +2,61 @@
   "schema_version": "1.0",
   "entity": "Theodore Roosevelt Presidential Library",
   "address": "3410 Chateau Rd, Medora, ND 58645",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "reviews": [
+    {
+      "id": "tripadvisor-2026-12-04-164f1bc5",
+      "source": "tripadvisor",
+      "date": "2026-12-04",
+      "visit_period": null,
+      "rating": 5,
+      "recommends": null,
+      "tone": 2,
+      "author": "SuriL",
+      "author_location": null,
+      "trip_type": "family",
+      "title": "A must-do in Medora and North Dakota",
+      "text": "What a library! The building architecture is beautiful and reflects the sense of place. The exhibits are educational, impressive, and interactive (which pleases both young and adult). It took us 3.5 hours to go through the whole space (including walking the outdoor trails). Each visitor is given a compass medallion as you enter, and you get AI generated images of yourself in various stages of Roosevelt’s life (rancher, president, soldier, Amazon explorer, etc.) as souvenir. In the summer, I can see making this visit in conjunction to the Medora musical and dinner, and turning it into a very fun day trip.",
+      "text_complete": true,
+      "themes": [
+        "architecture",
+        "interactive_exhibits",
+        "boardwalk_trails",
+        "ai_criticism"
+      ],
+      "sentiment": "positive",
+      "unmatched": null,
+      "responded": false,
+      "response_text": null,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g60973-d34391224-r1087681561-Theodore_Roosevelt_Presidential_Library-Medora_North_Dakota.html",
+      "collected_at": "2026-12-05",
+      "platform_id": "1087681561",
+      "analysis_source": "model"
+    },
+    {
+      "id": "google-2026-12-04-cb2c91fa",
+      "source": "google",
+      "date": "2026-12-04",
+      "visit_period": null,
+      "rating": 5,
+      "recommends": null,
+      "tone": 2,
+      "author": "Samantha Hostetler",
+      "author_location": null,
+      "trip_type": null,
+      "title": null,
+      "text": "Great experience!",
+      "text_complete": true,
+      "themes": [],
+      "sentiment": "positive",
+      "unmatched": null,
+      "responded": false,
+      "response_text": null,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25rd2FYRjVUVzFIVUdSbk1GcEdNVW95WWtOdVNVRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnkwaXF5TW1HUGRnMFpGMUoyYkNuSUE%7C%7C?hl=en-US",
+      "collected_at": "2026-12-05",
+      "platform_id": "Ci9DQUlRQUNvZENodHljRjlvT25rd2FYRjVUVzFIVUdSbk1GcEdNVW95WWtOdVNVRRAB",
+      "analysis_source": "model"
+    },
     {
       "id": "google-2026-12-03-d80fa271",
       "source": "google",
@@ -21,8 +74,8 @@
       "themes": [],
       "sentiment": "positive",
       "unmatched": null,
-      "responded": false,
-      "response_text": null,
+      "responded": true,
+      "response_text": "Thank you, Stephen! Five stars means a lot to our whole team. We hope your time with Roosevelt's story out here in the Badlands was a memorable one, and we'd love to welcome you back to Medora.",
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21GNVZFd3hhRnAxY0hRMmIyZ3dNakpUWVdwRloxRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOmF5VEwxaFp1cHQ2b2gwMjJTYWpFZ1E%7C%7C?hl=en-US",
       "collected_at": "2026-12-04",
       "platform_id": "Ci9DQUlRQUNvZENodHljRjlvT21GNVZFd3hhRnAxY0hRMmIyZ3dNakpUWVdwRloxRRAB",
@@ -26736,5 +26789,5 @@
       "unmatched": null
     }
   ],
-  "last_reply_refresh": "2026-11-28"
+  "last_reply_refresh": "2026-12-05"
 }

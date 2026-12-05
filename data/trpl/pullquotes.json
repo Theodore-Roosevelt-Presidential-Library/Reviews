@@ -1,22 +1,7 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "note": "Curated pull quotes for the public widget. Every quote is a verbatim substring of the review it came from — see collector/pullquotes.py. Remove one by deleting its object and running --rebuild.",
   "rejected_last_run": [
-    {
-      "id": "google-2026-11-20-a5b5526b",
-      "reason": "length 46 outside 60-220",
-      "offered": "The kids loved the interactives made for them."
-    },
-    {
-      "id": "google-2026-11-18-ba029418",
-      "reason": "length 50 outside 60-220",
-      "offered": "interactive, immersive, very enriching experience."
-    },
-    {
-      "id": "google-2026-11-15-fd7c3a45",
-      "reason": "length 38 outside 60-220",
-      "offered": "the ai interaction was a cool addition"
-    },
     {
       "id": "google-2026-11-14-6b3eea91",
       "reason": "length 35 outside 60-220",
@@ -28,24 +13,9 @@
       "offered": "Loved the variety of ways Theodores history was told."
     },
     {
-      "id": "google-2026-11-13-2c3af695",
-      "reason": "length 32 outside 60-220",
-      "offered": "4 hr visit to see and do it all."
-    },
-    {
       "id": "google-2026-11-11-177ce935",
       "reason": "length 43 outside 60-220",
       "offered": "The AI features were quite amazing as well."
-    },
-    {
-      "id": "google-2026-11-09-82c293c5",
-      "reason": "length 58 outside 60-220",
-      "offered": "So many facets of his life portrayed in engaging exhibits."
-    },
-    {
-      "id": "google-2026-11-09-4ee141b9",
-      "reason": "off-limits subject: sign up",
-      "offered": "Make sure to sign up for your entry time and plan at least 5 hours."
     },
     {
       "id": "google-2026-11-02-45db54bf",
@@ -63,6 +33,11 @@
       "offered": "the scenery surrounding the library is stunning."
     },
     {
+      "id": "google-2026-10-29-f935e5d4",
+      "reason": "length 42 outside 60-220",
+      "offered": "We had fun with all the interactive parts."
+    },
+    {
       "id": "tripadvisor-2026-10-26-94adbb44",
       "reason": "length 246 outside 60-220",
       "offered": "The library is located within Theodore Roosevelt National Park in Medora, North Dakota, so first you drive through the national park, enjoy the bison, prairie d"
@@ -73,9 +48,19 @@
       "offered": "Lots to see.  Plenty of interactive for adults and kids."
     },
     {
+      "id": "google-2026-10-25-5f08054c",
+      "reason": "length 33 outside 60-220",
+      "offered": "This one is the best one ever!!!!"
+    },
+    {
       "id": "google-2026-10-24-8c429bf2",
       "reason": "length 34 outside 60-220",
       "offered": "so beautiful and very educational."
+    },
+    {
+      "id": "google-2026-10-24-68a1b42c",
+      "reason": "length 49 outside 60-220",
+      "offered": "flow was well planned and kids will not be bored."
     },
     {
       "id": "google-2026-10-15-b22a1421",
@@ -95,32 +80,48 @@
   ],
   "cut_by_critic_last_run": [
     {
+      "quote": "interactive, immersive, very enriching experience. maybe it’s because im a teddy roosevelt geek but i felt the experience to the point of shedding a few tears.",
+      "reason": "Contains informal language and a personal emotional reaction that may not be clear to all readers; also uses lowercase 'im' and 'maybe' which is informal and slightly ungrammatical."
+    },
+    {
+      "quote": "the ai interaction was a cool addition and the handful of original items they had were stretched throughout the museum.",
+      "reason": "Contains a minor grammatical issue ('the handful of original items they had were stretched throughout the museum' is awkward) and informal tone; also 'stretched throughout' is unclear."
+    },
+    {
+      "quote": "4 hr visit to see and do it all. Loved all the interactments",
+      "reason": "Contains a spelling error: 'interactments' is not a correct word."
+    },
+    {
+      "quote": "Make sure to get your picture taken when you first enter.  This is part of the interactive experience.",
+      "reason": "Mentions taking a picture, which is disallowed."
+    },
+    {
+      "quote": "It was informative, interactive, fun, wonderful greeters, everything was perfect!",
+      "reason": "Mentions 'wonderful greeters' which names staff indirectly and is generic praise."
+    },
+    {
       "quote": "My entry time was at 1:30pm on a Saturday, and I stayed inside until 4:10pm, then explored the rooftop gardens and trail, and the boardwalk trail.",
-      "reason": "The quote mentions specific entry time and duration of visit, which is related to registration or timing details."
+      "reason": "Mentions entry time and duration of visit, which relates to registration or timing and is disallowed."
     },
     {
       "quote": "The displayed are all explained and many are inter active with the viewer.",
-      "reason": "Contains spelling errors: 'displayed' should be 'displays' and 'inter active' should be 'interactive'."
+      "reason": "Contains a spelling error: 'inter active' should be 'interactive'."
     },
     {
       "quote": "We especially enjoyed the computer generated hollow gram of TR that U could as him questions and he would reply !",
-      "reason": "Contains spelling errors and informal language: 'hollow gram' should be 'hologram', 'U' should be 'you'."
-    },
-    {
-      "quote": "Kids and adults had so much fun. We could have spent another 2 hours there if we wanted!",
-      "reason": "Mentions hypothetical duration of stay which relates to timing and visit length."
+      "reason": "Contains spelling errors and informal language: 'hollow gram' instead of 'hologram', 'U' instead of 'you'."
     },
     {
       "quote": "Full of lots of information as well as artifacts, interactive activities that seem to appeal to adults and kids, and a good restaurant for lunch or a snack while you are there.",
-      "reason": "Mentions a restaurant and food options, which is not allowed."
+      "reason": "Mentions a restaurant on site, which is not allowed."
     },
     {
       "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
-      "reason": "Mentions photographs of visitors, which is not allowed."
+      "reason": "Mentions 'featuring their own faces' which implies photos of visitors, not allowed."
     },
     {
       "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
-      "reason": "Mentions photographs of visitors, which is not allowed."
+      "reason": "Mentions 'featuring their own faces' which implies photos of visitors, not allowed."
     },
     {
       "quote": "So many families and school kids were there to absorb and participate since teacher conferences were going on in area districts.",
@@ -128,18 +129,47 @@
     },
     {
       "quote": "Artificial intelligence Roosevelt exhibit lets you ask him questions and makes photos of you in the time period.",
-      "reason": "Mentions photographs of visitors, which is not allowed."
+      "reason": "Mentions photos of visitors, which is not allowed."
     },
     {
-      "quote": "LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
-      "reason": "Contains spelling errors and typos."
+      "quote": "FABULOUS! LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
+      "reason": "Contains spelling errors ('TOGRAPHY', 'EXCIBITS') and mentions photos of visitors."
+    },
+    {
+      "quote": "Truly, one of the most complete National Park experiences obe could have.",
+      "reason": "Contains a typo ('obe' instead of 'one')."
     },
     {
       "quote": "I didn’t think I would like it but it was so much fun. Interactive and entertaining.",
-      "reason": "Contains a mild concession ('I didn’t think I would like it')."
+      "reason": "Contains hedging language ('I didn’t think I would like it but...')."
+    },
+    {
+      "quote": "Exceptional experience!   Takes 2 hrs if you're quick & up to 4 hrs to fully participate & enjoy a most memorable experience!",
+      "reason": "Mentions duration and uses informal language that reads as generic and includes hedging ('if you're quick')."
     }
   ],
   "quotes": [
+    {
+      "id": "tripadvisor-2026-12-04-164f1bc5",
+      "quote": "The exhibits are educational, impressive, and interactive (which pleases both young and adult). It took us 3.5 hours to go through the whole space (including walking the outdoor trails).",
+      "draw": "kids stayed engaged",
+      "themes": [
+        "interactive_exhibits",
+        "dwell_time",
+        "boardwalk_trails"
+      ],
+      "review_themes": [
+        "architecture",
+        "interactive_exhibits",
+        "boardwalk_trails",
+        "ai_criticism"
+      ],
+      "author": "SuriL",
+      "source": "tripadvisor",
+      "date": "2026-12-04",
+      "rating": 5,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g60973-d34391224-r1087681561-Theodore_Roosevelt_Presidential_Library-Medora_North_Dakota.html"
+    },
     {
       "id": "google-2026-12-02-08cc8f1f",
       "quote": "Plan on spending 4 to 5 hours to see the whole library.   Longer if you walk the pa ty hs around the library.   Stunning views of the surrounding landscapes.",
@@ -294,25 +324,6 @@
       "date": "2026-11-20",
       "rating": 5,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25SVmJsaHRXbUZKUlZoWWJWaE5OVkZDWjBKNVlVRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnRVblhtWmFJRVhYbVhNNVFCZ0J5YUE%7C%7C?hl=en-US"
-    },
-    {
-      "id": "google-2026-11-17-eae4ad2b",
-      "quote": "It’s also very kid friendly with lots of interactive spots and storytelling.",
-      "draw": "kids stayed engaged",
-      "themes": [
-        "interactive_exhibits",
-        "families"
-      ],
-      "review_themes": [
-        "architecture",
-        "interactive_exhibits",
-        "families"
-      ],
-      "author": "Susanne W.",
-      "source": "google",
-      "date": "2026-11-17",
-      "rating": 5,
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25jMlFVRnRZbTlRVkVoMVRsRXRlWFZpVUZkTmFsRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnc2QUFtYm9QVEh1TlEteXViUFdNalE%7C%7C?hl=en-US"
     },
     {
       "id": "google-2026-11-17-5f57bc9e",
@@ -492,6 +503,25 @@
       "date": "2026-11-09",
       "rating": 5,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sU05HazVjVnB0TVUxeFRXRjVaSEJOYzFwdFRIYxAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnlSNGk5cVptMU1xTWF5ZHBNc1ptTHc%7C%7C?hl=en-US"
+    },
+    {
+      "id": "google-2026-11-09-82c293c5",
+      "quote": "So many facets of his life portrayed in engaging exhibits.  The many visual/media presentations were both entertaining & enlightening.",
+      "draw": "engaging exhibits",
+      "themes": [
+        "interactive_exhibits",
+        "interpretation"
+      ],
+      "review_themes": [
+        "interactive_exhibits",
+        "architecture",
+        "staff"
+      ],
+      "author": "joe C.",
+      "source": "google",
+      "date": "2026-11-09",
+      "rating": 5,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kNVVGOXhiMVZVYzJrM04zUXRiSFJSUjNKaE5sRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnd5UF9xb1VUc2k3N3QtbHRRR3JhNlE%7C%7C?hl=en-US"
     },
     {
       "id": "tripadvisor-2026-11-02-71ca88e9",
@@ -1227,22 +1257,6 @@
       "date": "2026-10-06",
       "rating": 5,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205UGIwc3lVbnBFUWtsaVluRkdXV1pqZDJSS2JFRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOm9Pb0syUnpEQkliYnFGWWZjd2RKbEE%7C%7C?hl=en"
-    },
-    {
-      "id": "google-2026-10-06-be5a84e0",
-      "quote": "He was an inspiring individual with many life experiences. This library manages to help you live them.",
-      "draw": "interpretation",
-      "themes": [
-        "interpretation"
-      ],
-      "review_themes": [
-        "interpretation"
-      ],
-      "author": "Michael T.",
-      "source": "google",
-      "date": "2026-10-06",
-      "rating": 5,
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ad1ZVUmpXV0prWWxVME5sVk5Ta05LTTNCRFMwRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnZwVURjWWJkYlU0NlVNSkNKM3BDS0E%7C%7C?hl=en"
     }
   ]
 }
