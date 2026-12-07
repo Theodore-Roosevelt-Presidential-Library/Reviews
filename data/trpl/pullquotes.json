@@ -1,7 +1,12 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "note": "Curated pull quotes for the public widget. Every quote is a verbatim substring of the review it came from — see collector/pullquotes.py. Remove one by deleting its object and running --rebuild.",
   "rejected_last_run": [
+    {
+      "id": "google-2026-12-07-d53a11c0",
+      "reason": "length 40 outside 60-220",
+      "offered": "Not too much out of the main interstate."
+    },
     {
       "id": "google-2026-11-20-a5b5526b",
       "reason": "length 46 outside 60-220",
@@ -11,6 +16,11 @@
       "id": "google-2026-11-18-ba029418",
       "reason": "length 50 outside 60-220",
       "offered": "interactive, immersive, very enriching experience."
+    },
+    {
+      "id": "google-2026-11-15-fd7c3a45",
+      "reason": "length 38 outside 60-220",
+      "offered": "the ai interaction was a cool addition"
     },
     {
       "id": "google-2026-11-14-6b3eea91",
@@ -34,8 +44,8 @@
     },
     {
       "id": "google-2026-11-09-4ee141b9",
-      "reason": "off-limits subject: sign up",
-      "offered": "Make sure to sign up for your entry time and plan at least 5 hours."
+      "reason": "length 58 outside 60-220",
+      "offered": "They have a small dining area with food items to purchase."
     },
     {
       "id": "google-2026-11-02-45db54bf",
@@ -53,6 +63,11 @@
       "offered": "the scenery surrounding the library is stunning."
     },
     {
+      "id": "tripadvisor-2026-10-27-1153661c",
+      "reason": "length 58 outside 60-220",
+      "offered": "Stayed about a total of 5 hours. Highly enjoyed the visit."
+    },
+    {
       "id": "tripadvisor-2026-10-26-94adbb44",
       "reason": "length 246 outside 60-220",
       "offered": "The library is located within Theodore Roosevelt National Park in Medora, North Dakota, so first you drive through the national park, enjoy the bison, prairie d"
@@ -63,9 +78,19 @@
       "offered": "Lots to see.  Plenty of interactive for adults and kids."
     },
     {
+      "id": "google-2026-10-25-5f08054c",
+      "reason": "length 33 outside 60-220",
+      "offered": "This one is the best one ever!!!!"
+    },
+    {
       "id": "google-2026-10-24-8c429bf2",
       "reason": "length 34 outside 60-220",
       "offered": "so beautiful and very educational."
+    },
+    {
+      "id": "google-2026-10-24-68a1b42c",
+      "reason": "length 49 outside 60-220",
+      "offered": "flow was well planned and kids will not be bored."
     },
     {
       "id": "google-2026-10-15-b22a1421",
@@ -78,6 +103,11 @@
       "offered": "A super hands on educational, tech savy facility."
     },
     {
+      "id": "tripadvisor-2026-10-13-ba1e72ea",
+      "reason": "length 54 outside 60-220",
+      "offered": "I didn’t think I would like it but it was so much fun."
+    },
+    {
       "id": "google-2026-10-09-66d8661a",
       "reason": "length 29 outside 60-220",
       "offered": "Great interactive AI library."
@@ -85,64 +115,48 @@
   ],
   "cut_by_critic_last_run": [
     {
-      "quote": "the ai interaction was a cool addition and the handful of original items they had were stretched throughout the museum.",
-      "reason": "Contains a minor spelling error ('ai' should be 'AI')."
-    },
-    {
-      "quote": "It was informative, interactive, fun, wonderful greeters, everything was perfect!",
-      "reason": "Mentions 'wonderful greeters' which names staff members."
-    },
-    {
       "quote": "My entry time was at 1:30pm on a Saturday, and I stayed inside until 4:10pm, then explored the rooftop gardens and trail, and the boardwalk trail.",
-      "reason": "Mentions entry time and duration of visit, which relates to registration/time."
+      "reason": "Mentions specific entry time and duration of visit, which is not allowed."
     },
     {
       "quote": "The displayed are all explained and many are inter active with the viewer.",
-      "reason": "Contains a spelling error ('displayed' should be 'displays', 'inter active' should be 'interactive')."
+      "reason": "Contains a spelling error: 'displayed' instead of 'displays' and 'inter active' should be 'interactive'."
     },
     {
       "quote": "We especially enjoyed the computer generated hollow gram of TR that U could as him questions and he would reply !",
-      "reason": "Contains spelling errors and informal language ('hollow gram' should be 'hologram', 'U' should be 'you')."
+      "reason": "Contains informal language and spelling errors: 'hollow gram' instead of 'hologram', 'U' instead of 'you'."
     },
     {
       "quote": "Kids and adults had so much fun. We could have spent another 2 hours there if we wanted!",
-      "reason": "Mentions hypothetical time spent, which relates to visit duration."
+      "reason": "Mentions hypothetical extended visit time, which is not allowed."
     },
     {
-      "quote": "full of lots of information as well as artifacts, interactive activities that seem to appeal to adults and kids, and a good restaurant for lunch or a snack while you are there.",
-      "reason": "Mentions a restaurant which is not allowed."
+      "quote": "Full of lots of information as well as artifacts, interactive activities that seem to appeal to adults and kids, and a good restaurant for lunch or a snack while you are there.",
+      "reason": "Mentions a restaurant and food options, which is not allowed."
     },
     {
-      "quote": "Loved the whole experience. Looks like they are trying to add more walking paths around the building also.",
-      "reason": "Mentions ongoing construction or additions, which is not allowed."
+      "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
+      "reason": "Mentions photographs of visitors, which is not allowed."
+    },
+    {
+      "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
+      "reason": "Mentions photographs of visitors, which is not allowed."
     },
     {
       "quote": "So many families and school kids were there to absorb and participate since teacher conferences were going on in area districts.",
-      "reason": "Mentions school kids and teacher conferences, which is context not suitable for promotional quote."
-    },
-    {
-      "quote": "The flow the interactive things,  seating was everywhere,  flow was well planned and kids will not be bored.",
-      "reason": "Contains grammatical errors and awkward phrasing."
+      "reason": "Mentions school kids and teacher conferences, which is not clearly promotional or compelling for a stranger to visit."
     },
     {
       "quote": "Artificial intelligence Roosevelt exhibit lets you ask him questions and makes photos of you in the time period.",
-      "reason": "Mentions photos of visitors, which is not allowed."
+      "reason": "Mentions photographs of visitors, which is not allowed."
     },
     {
-      "quote": "LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
-      "reason": "Contains spelling errors and mentions photos of visitors."
+      "quote": "FABULOUS! LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
+      "reason": "Contains spelling errors and typos."
     },
     {
       "quote": "Truly, one of the most complete National Park experiences obe could have.",
-      "reason": "Contains a typo ('obe' instead of 'one')."
-    },
-    {
-      "quote": "I didn’t think I would like it but it was so much fun. Interactive and entertaining.",
-      "reason": "Contains hedging language ('I didn’t think I would like it')."
-    },
-    {
-      "quote": "Exceptional experience!   Takes 2 hrs if you're quick & up to 4 hrs to fully participate & enjoy a most memorable experience!",
-      "reason": "Mentions duration of visit, which is similar to mentioning registration or timing details."
+      "reason": "Contains a spelling error ('obe' instead of 'one')."
     }
   ],
   "quotes": [
@@ -786,6 +800,25 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201eE5XdFVaa2hNYm5OV1NtWkJSMlpOWTFadWMyYxAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOm5xNWtUZkhMbnNWSmZBR2ZNY1Zuc2c%7C%7C?hl=en"
     },
     {
+      "id": "google-2026-10-25-0132df33",
+      "quote": "A lot of interactive fun with American history in a beautiful facility. It's worth the trip!",
+      "draw": "worth the drive",
+      "themes": [
+        "interactive_exhibits",
+        "architecture"
+      ],
+      "review_themes": [
+        "interactive_exhibits",
+        "architecture",
+        "drive_market"
+      ],
+      "author": "Jay S.",
+      "source": "google",
+      "date": "2026-10-25",
+      "rating": 5,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25wWmFVNTJjVk0yYjNWaVUycEhNa2R6YTBGZlRuYxAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnpZaU52cVM2b3ViU2pHMkdza0FfTnc%7C%7C?hl=en"
+    },
+    {
       "id": "google-2026-10-24-bc8f7e2a",
       "quote": "It is so full of information. Was like the best history lesson ever.",
       "draw": "worth the visit",
@@ -922,24 +955,6 @@
       "date": "2026-10-22",
       "rating": 5,
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205V1YwSnpVR1F0WDNkTGIwMXpOek5tUVVaVlprRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOm9WV0JzUGQtX3dLb01zNzNmQUZVZkE%7C%7C?hl=en"
-    },
-    {
-      "id": "google-2026-10-22-86a3de83",
-      "quote": "We spent about 3 and 1/2 hours there and still didn't see it all.",
-      "draw": "worth the drive",
-      "themes": [
-        "drive_market"
-      ],
-      "review_themes": [
-        "landscape",
-        "architecture",
-        "dwell_time"
-      ],
-      "author": "Doug P.",
-      "source": "google",
-      "date": "2026-10-22",
-      "rating": 5,
-      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2prM2MxOTJWelF3YlVaUk4yZExlRUpDVVdwc1lrRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOjk3c192VzQwbUZRN2dLeEJCUWpsYkE%7C%7C?hl=en"
     },
     {
       "id": "google-2026-10-19-798c49f7",
