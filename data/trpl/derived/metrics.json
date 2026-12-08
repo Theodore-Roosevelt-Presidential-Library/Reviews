@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "entity": "Theodore Roosevelt Presidential Library",
   "excluded_from_windows": {
     "count": 0,
@@ -29,11 +29,11 @@
     "year": 2026,
     "range": [
       "2026-01-01",
-      "2026-12-07"
+      "2026-12-08"
     ],
     "prior_range": [
       "2025-01-01",
-      "2025-12-07"
+      "2025-12-08"
     ],
     "current": {
       "count": 1030,
@@ -189,70 +189,71 @@
     "7": {
       "days": 7,
       "range": [
-        "2026-12-01",
-        "2026-12-07"
+        "2026-12-02",
+        "2026-12-08"
       ],
       "prior_range": [
-        "2026-11-24",
-        "2026-11-30"
+        "2026-11-25",
+        "2026-12-01"
       ],
       "current": {
-        "count": 10,
-        "rated_count": 9,
+        "count": 9,
+        "rated_count": 8,
         "average": 5.0,
         "distribution": {
           "1": 0,
           "2": 0,
           "3": 0,
           "4": 0,
-          "5": 9
+          "5": 8
         },
         "pct_5_star": 100.0,
         "pct_low": 0.0,
         "by_source": {
-          "google": 8,
+          "google": 7,
           "tripadvisor": 1,
           "facebook": 1
         },
         "sentiment": {
           "positive_with_criticism": 1,
-          "positive": 9
+          "positive": 8
         },
         "themes": {
-          "interactive_exhibits": 3,
-          "dwell_time": 2,
-          "age_tiers": 2,
+          "interactive_exhibits": 2,
           "parking": 1,
           "architecture": 1,
           "boardwalk_trails": 1,
           "ai_criticism": 1,
+          "dwell_time": 1,
           "landscape": 1,
-          "historical_balance": 1
+          "historical_balance": 1,
+          "age_tiers": 1
         },
         "unanswered": 5
       },
       "prior": {
-        "count": 5,
-        "rated_count": 5,
+        "count": 4,
+        "rated_count": 4,
         "average": 5.0,
         "distribution": {
           "1": 0,
           "2": 0,
           "3": 0,
           "4": 0,
-          "5": 5
+          "5": 4
         },
         "pct_5_star": 100.0,
         "pct_low": 0.0,
         "by_source": {
-          "google": 5
+          "google": 4
         },
         "sentiment": {
-          "positive": 5
+          "positive": 4
         },
         "themes": {
           "interactive_exhibits": 2,
-          "interpretation": 2,
+          "age_tiers": 1,
+          "dwell_time": 1,
           "architecture": 1,
           "landscape": 1,
           "families": 1
@@ -267,80 +268,56 @@
       },
       "theme_movement": [
         {
-          "theme": "interpretation",
-          "current": 0,
-          "prior": 2,
-          "current_share": 0.0,
-          "prior_share": 40.0,
-          "change": -40.0
-        },
-        {
-          "theme": "age_tiers",
-          "current": 2,
-          "prior": 0,
-          "current_share": 20.0,
-          "prior_share": 0.0,
-          "change": 20.0
-        },
-        {
-          "theme": "dwell_time",
-          "current": 2,
-          "prior": 0,
-          "current_share": 20.0,
-          "prior_share": 0.0,
-          "change": 20.0
-        },
-        {
           "theme": "interactive_exhibits",
-          "current": 3,
+          "current": 2,
           "prior": 2,
-          "current_share": 30.0,
-          "prior_share": 40.0,
-          "change": -10.0
+          "current_share": 22.2,
+          "prior_share": 50.0,
+          "change": -27.8
         }
       ]
     },
     "30": {
       "days": 30,
       "range": [
-        "2026-11-08",
-        "2026-12-07"
+        "2026-11-09",
+        "2026-12-08"
       ],
       "prior_range": [
-        "2026-10-09",
-        "2026-11-07"
+        "2026-10-10",
+        "2026-11-08"
       ],
       "current": {
-        "count": 56,
-        "rated_count": 55,
+        "count": 54,
+        "rated_count": 53,
         "average": 4.98,
         "distribution": {
           "1": 0,
           "2": 0,
           "3": 0,
           "4": 1,
-          "5": 54
+          "5": 52
         },
-        "pct_5_star": 98.2,
+        "pct_5_star": 98.1,
         "pct_low": 0.0,
         "by_source": {
-          "google": 54,
+          "google": 52,
           "tripadvisor": 1,
           "facebook": 1
         },
         "sentiment": {
           "positive_with_criticism": 9,
-          "positive": 44,
+          "positive": 42,
           "mixed": 3
         },
         "themes": {
           "interactive_exhibits": 25,
           "architecture": 13,
           "dwell_time": 8,
-          "interpretation": 7,
           "ai_criticism": 6,
           "landscape": 6,
           "historical_balance": 6,
+          "interpretation": 6,
           "families": 4,
           "food_beverage": 3,
           "boardwalk_trails": 2,
@@ -358,55 +335,55 @@
         "unanswered": 7
       },
       "prior": {
-        "count": 155,
-        "rated_count": 155,
-        "average": 4.74,
+        "count": 149,
+        "rated_count": 149,
+        "average": 4.78,
         "distribution": {
-          "1": 6,
-          "2": 1,
+          "1": 5,
+          "2": 0,
           "3": 3,
           "4": 7,
-          "5": 138
+          "5": 134
         },
-        "pct_5_star": 89.0,
-        "pct_low": 6.5,
+        "pct_5_star": 89.9,
+        "pct_low": 5.4,
         "by_source": {
-          "google": 137,
-          "tripadvisor": 14,
+          "google": 132,
+          "tripadvisor": 13,
           "yelp": 4
         },
         "sentiment": {
+          "positive": 115,
           "positive_with_criticism": 19,
-          "positive": 119,
-          "mixed": 9,
-          "negative": 8
+          "mixed": 8,
+          "negative": 7
         },
         "themes": {
-          "interactive_exhibits": 63,
+          "interactive_exhibits": 60,
           "architecture": 38,
           "interpretation": 17,
           "landscape": 14,
-          "food_beverage": 11,
           "historical_balance": 11,
-          "ai_criticism": 11,
+          "food_beverage": 10,
           "dwell_time": 10,
           "staff": 9,
-          "boardwalk_trails": 9,
-          "parking": 9,
           "families": 9,
-          "rooftop": 7,
+          "ai_criticism": 9,
+          "boardwalk_trails": 8,
+          "parking": 8,
           "retail": 7,
           "age_tiers": 6,
+          "rooftop": 6,
           "conservation_message": 6,
-          "wayfinding_signage": 6,
           "crowding": 6,
           "visitor_flow": 6,
+          "wayfinding_signage": 5,
           "drive_market": 5,
           "guided_tours": 4,
-          "ticket_pricing": 4,
           "retail_pricing": 4,
-          "accessibility": 4,
-          "timed_entry": 4,
+          "ticket_pricing": 3,
+          "accessibility": 3,
+          "timed_entry": 3,
           "grounds_conduct": 2,
           "restrooms": 2,
           "peer_comparison": 1,
@@ -414,182 +391,174 @@
           "value_for_money": 1,
           "water_availability": 1
         },
-        "unanswered": 2
+        "unanswered": 1
       },
       "delta": {
-        "count": -99,
-        "average": 0.24,
-        "pct_5_star": 9.2,
-        "pct_low": -6.5
+        "count": -95,
+        "average": 0.2,
+        "pct_5_star": 8.2,
+        "pct_low": -5.4
       },
       "theme_movement": [
         {
           "theme": "dwell_time",
           "current": 8,
           "prior": 10,
-          "current_share": 14.3,
-          "prior_share": 6.5,
-          "change": 7.8
+          "current_share": 14.8,
+          "prior_share": 6.7,
+          "change": 8.1
         },
         {
           "theme": "interactive_exhibits",
           "current": 25,
-          "prior": 63,
-          "current_share": 44.6,
-          "prior_share": 40.6,
-          "change": 4.0
+          "prior": 60,
+          "current_share": 46.3,
+          "prior_share": 40.3,
+          "change": 6.0
         },
         {
-          "theme": "parking",
-          "current": 1,
+          "theme": "ai_criticism",
+          "current": 6,
           "prior": 9,
-          "current_share": 1.8,
-          "prior_share": 5.8,
-          "change": -4.0
+          "current_share": 11.1,
+          "prior_share": 6.0,
+          "change": 5.1
         },
         {
           "theme": "visitor_flow",
           "current": 0,
           "prior": 6,
           "current_share": 0.0,
-          "prior_share": 3.9,
-          "change": -3.9
-        },
-        {
-          "theme": "wayfinding_signage",
-          "current": 0,
-          "prior": 6,
-          "current_share": 0.0,
-          "prior_share": 3.9,
-          "change": -3.9
-        },
-        {
-          "theme": "ai_criticism",
-          "current": 6,
-          "prior": 11,
-          "current_share": 10.7,
-          "prior_share": 7.1,
-          "change": 3.6
+          "prior_share": 4.0,
+          "change": -4.0
         },
         {
           "theme": "historical_balance",
           "current": 6,
           "prior": 11,
-          "current_share": 10.7,
-          "prior_share": 7.1,
-          "change": 3.6
+          "current_share": 11.1,
+          "prior_share": 7.4,
+          "change": 3.7
+        },
+        {
+          "theme": "parking",
+          "current": 1,
+          "prior": 8,
+          "current_share": 1.9,
+          "prior_share": 5.4,
+          "change": -3.5
         },
         {
           "theme": "drive_market",
           "current": 0,
           "prior": 5,
           "current_share": 0.0,
-          "prior_share": 3.2,
-          "change": -3.2
+          "prior_share": 3.4,
+          "change": -3.4
+        },
+        {
+          "theme": "wayfinding_signage",
+          "current": 0,
+          "prior": 5,
+          "current_share": 0.0,
+          "prior_share": 3.4,
+          "change": -3.4
         },
         {
           "theme": "retail",
           "current": 1,
           "prior": 7,
-          "current_share": 1.8,
-          "prior_share": 4.5,
-          "change": -2.7
-        },
-        {
-          "theme": "rooftop",
-          "current": 1,
-          "prior": 7,
-          "current_share": 1.8,
-          "prior_share": 4.5,
-          "change": -2.7
+          "current_share": 1.9,
+          "prior_share": 4.7,
+          "change": -2.8
         },
         {
           "theme": "retail_pricing",
           "current": 0,
           "prior": 4,
           "current_share": 0.0,
-          "prior_share": 2.6,
-          "change": -2.6
-        },
-        {
-          "theme": "ticket_pricing",
-          "current": 0,
-          "prior": 4,
-          "current_share": 0.0,
-          "prior_share": 2.6,
-          "change": -2.6
-        },
-        {
-          "theme": "boardwalk_trails",
-          "current": 2,
-          "prior": 9,
-          "current_share": 3.6,
-          "prior_share": 5.8,
-          "change": -2.2
+          "prior_share": 2.7,
+          "change": -2.7
         },
         {
           "theme": "staff",
           "current": 2,
           "prior": 9,
-          "current_share": 3.6,
-          "prior_share": 5.8,
-          "change": -2.2
+          "current_share": 3.7,
+          "prior_share": 6.0,
+          "change": -2.3
         },
         {
           "theme": "conservation_message",
           "current": 1,
           "prior": 6,
-          "current_share": 1.8,
-          "prior_share": 3.9,
-          "change": -2.1
+          "current_share": 1.9,
+          "prior_share": 4.0,
+          "change": -2.2
         },
         {
           "theme": "crowding",
           "current": 1,
           "prior": 6,
-          "current_share": 1.8,
-          "prior_share": 3.9,
-          "change": -2.1
+          "current_share": 1.9,
+          "prior_share": 4.0,
+          "change": -2.2
+        },
+        {
+          "theme": "rooftop",
+          "current": 1,
+          "prior": 6,
+          "current_share": 1.9,
+          "prior_share": 4.0,
+          "change": -2.2
+        },
+        {
+          "theme": "ticket_pricing",
+          "current": 0,
+          "prior": 3,
+          "current_share": 0.0,
+          "prior_share": 2.0,
+          "change": -2.0
         },
         {
           "theme": "landscape",
           "current": 6,
           "prior": 14,
-          "current_share": 10.7,
-          "prior_share": 9.0,
+          "current_share": 11.1,
+          "prior_share": 9.4,
           "change": 1.7
         },
         {
-          "theme": "food_beverage",
-          "current": 3,
-          "prior": 11,
-          "current_share": 5.4,
-          "prior_share": 7.1,
+          "theme": "boardwalk_trails",
+          "current": 2,
+          "prior": 8,
+          "current_share": 3.7,
+          "prior_share": 5.4,
           "change": -1.7
         },
         {
-          "theme": "interpretation",
-          "current": 7,
-          "prior": 17,
-          "current_share": 12.5,
-          "prior_share": 11.0,
-          "change": 1.5
+          "theme": "timed_entry",
+          "current": 2,
+          "prior": 3,
+          "current_share": 3.7,
+          "prior_share": 2.0,
+          "change": 1.7
         },
         {
           "theme": "architecture",
           "current": 13,
           "prior": 38,
-          "current_share": 23.2,
-          "prior_share": 24.5,
-          "change": -1.3
+          "current_share": 24.1,
+          "prior_share": 25.5,
+          "change": -1.4
         },
         {
           "theme": "families",
           "current": 4,
           "prior": 9,
-          "current_share": 7.1,
-          "prior_share": 5.8,
-          "change": 1.3
+          "current_share": 7.4,
+          "prior_share": 6.0,
+          "change": 1.4
         },
         {
           "theme": "grounds_conduct",
@@ -608,100 +577,108 @@
           "change": -1.3
         },
         {
-          "theme": "timed_entry",
-          "current": 2,
-          "prior": 4,
-          "current_share": 3.6,
-          "prior_share": 2.6,
-          "change": 1.0
-        },
-        {
-          "theme": "accessibility",
-          "current": 1,
-          "prior": 4,
-          "current_share": 1.8,
-          "prior_share": 2.6,
-          "change": -0.8
+          "theme": "food_beverage",
+          "current": 3,
+          "prior": 10,
+          "current_share": 5.6,
+          "prior_share": 6.7,
+          "change": -1.2
         },
         {
           "theme": "guided_tours",
           "current": 1,
           "prior": 4,
-          "current_share": 1.8,
-          "prior_share": 2.6,
+          "current_share": 1.9,
+          "prior_share": 2.7,
           "change": -0.8
+        },
+        {
+          "theme": "interpretation",
+          "current": 6,
+          "prior": 17,
+          "current_share": 11.1,
+          "prior_share": 11.4,
+          "change": -0.3
         },
         {
           "theme": "age_tiers",
           "current": 2,
           "prior": 6,
-          "current_share": 3.6,
-          "prior_share": 3.9,
+          "current_share": 3.7,
+          "prior_share": 4.0,
           "change": -0.3
+        },
+        {
+          "theme": "accessibility",
+          "current": 1,
+          "prior": 3,
+          "current_share": 1.9,
+          "prior_share": 2.0,
+          "change": -0.2
         }
       ]
     },
     "60": {
       "days": 60,
       "range": [
-        "2026-10-09",
-        "2026-12-07"
+        "2026-10-10",
+        "2026-12-08"
       ],
       "prior_range": [
-        "2026-08-10",
-        "2026-10-08"
+        "2026-08-11",
+        "2026-10-09"
       ],
       "current": {
-        "count": 211,
-        "rated_count": 210,
-        "average": 4.8,
+        "count": 203,
+        "rated_count": 202,
+        "average": 4.83,
         "distribution": {
-          "1": 6,
-          "2": 1,
+          "1": 5,
+          "2": 0,
           "3": 3,
           "4": 8,
-          "5": 192
+          "5": 186
         },
-        "pct_5_star": 91.4,
-        "pct_low": 4.8,
+        "pct_5_star": 92.1,
+        "pct_low": 4.0,
         "by_source": {
-          "google": 191,
-          "tripadvisor": 15,
+          "google": 184,
+          "tripadvisor": 14,
           "facebook": 1,
           "yelp": 4
         },
         "sentiment": {
           "positive_with_criticism": 28,
-          "positive": 163,
-          "mixed": 12,
-          "negative": 8
+          "positive": 157,
+          "mixed": 11,
+          "negative": 7
         },
         "themes": {
-          "interactive_exhibits": 88,
+          "interactive_exhibits": 85,
           "architecture": 51,
-          "interpretation": 24,
+          "interpretation": 23,
           "landscape": 20,
           "dwell_time": 18,
-          "ai_criticism": 17,
           "historical_balance": 17,
-          "food_beverage": 14,
+          "ai_criticism": 15,
           "families": 13,
-          "boardwalk_trails": 11,
+          "food_beverage": 13,
           "staff": 11,
-          "parking": 10,
+          "boardwalk_trails": 10,
+          "parking": 9,
           "age_tiers": 8,
           "retail": 8,
-          "rooftop": 8,
+          "rooftop": 7,
           "conservation_message": 7,
           "crowding": 7,
-          "timed_entry": 6,
-          "wayfinding_signage": 6,
           "visitor_flow": 6,
           "guided_tours": 5,
-          "accessibility": 5,
+          "timed_entry": 5,
+          "wayfinding_signage": 5,
           "drive_market": 5,
-          "ticket_pricing": 4,
+          "accessibility": 4,
           "retail_pricing": 4,
+          "ticket_pricing": 3,
           "grounds_conduct": 2,
           "restrooms": 2,
           "peer_comparison": 1,
@@ -709,138 +686,138 @@
           "value_for_money": 1,
           "water_availability": 1
         },
-        "unanswered": 9
+        "unanswered": 8
       },
       "prior": {
-        "count": 473,
-        "rated_count": 470,
-        "average": 4.61,
+        "count": 469,
+        "rated_count": 466,
+        "average": 4.59,
         "distribution": {
-          "1": 22,
-          "2": 15,
+          "1": 23,
+          "2": 16,
           "3": 12,
           "4": 28,
-          "5": 393
+          "5": 387
         },
-        "pct_5_star": 83.6,
-        "pct_low": 10.4,
+        "pct_5_star": 83.0,
+        "pct_low": 10.9,
         "by_source": {
-          "tripadvisor": 41,
-          "google": 418,
+          "tripadvisor": 40,
+          "google": 415,
           "yelp": 11,
           "facebook": 3
         },
         "sentiment": {
-          "mixed": 26,
-          "positive": 317,
-          "negative": 35,
-          "positive_with_criticism": 95
+          "positive": 315,
+          "negative": 36,
+          "mixed": 27,
+          "positive_with_criticism": 91
         },
         "themes": {
-          "interactive_exhibits": 173,
-          "architecture": 87,
+          "interactive_exhibits": 172,
+          "architecture": 85,
           "timed_entry": 65,
-          "interpretation": 52,
+          "interpretation": 51,
+          "ai_criticism": 45,
           "families": 43,
-          "ai_criticism": 43,
-          "crowding": 40,
+          "crowding": 39,
           "landscape": 37,
-          "dwell_time": 31,
+          "dwell_time": 30,
           "ticket_pricing": 28,
-          "parking": 26,
+          "parking": 27,
+          "rooftop": 25,
           "staff": 24,
-          "rooftop": 24,
-          "food_beverage": 23,
-          "visitor_flow": 20,
-          "boardwalk_trails": 19,
-          "queues": 18,
-          "wayfinding_signage": 18,
-          "retail": 15,
+          "food_beverage": 22,
+          "boardwalk_trails": 20,
+          "wayfinding_signage": 19,
+          "visitor_flow": 19,
+          "queues": 17,
           "grounds_conduct": 15,
+          "retail": 14,
           "sellouts": 14,
           "age_tiers": 13,
           "accessibility": 12,
-          "restrooms": 10,
           "historical_balance": 9,
+          "restrooms": 9,
           "guided_tours": 8,
           "peer_comparison": 8,
           "security_screening": 8,
-          "conservation_message": 7,
-          "value_for_money": 7,
+          "conservation_message": 6,
+          "value_for_money": 6,
           "retail_pricing": 4,
           "staff_training": 4,
-          "drive_market": 4,
           "walkup_expectations": 3,
+          "drive_market": 3,
           "media_driven_awareness": 2,
           "capacity": 2,
           "water_availability": 1,
           "data_privacy": 1,
           "international_visitor": 1
         },
-        "unanswered": 5
+        "unanswered": 6
       },
       "delta": {
-        "count": -262,
-        "average": 0.19,
-        "pct_5_star": 7.8,
-        "pct_low": -5.6
+        "count": -266,
+        "average": 0.24,
+        "pct_5_star": 9.1,
+        "pct_low": -6.9
       },
       "theme_movement": [
         {
           "theme": "timed_entry",
-          "current": 6,
+          "current": 5,
           "prior": 65,
-          "current_share": 2.8,
-          "prior_share": 13.7,
-          "change": -10.9
+          "current_share": 2.5,
+          "prior_share": 13.9,
+          "change": -11.4
+        },
+        {
+          "theme": "architecture",
+          "current": 51,
+          "prior": 85,
+          "current_share": 25.1,
+          "prior_share": 18.1,
+          "change": 7.0
         },
         {
           "theme": "historical_balance",
           "current": 17,
           "prior": 9,
-          "current_share": 8.1,
+          "current_share": 8.4,
           "prior_share": 1.9,
-          "change": 6.2
-        },
-        {
-          "theme": "architecture",
-          "current": 51,
-          "prior": 87,
-          "current_share": 24.2,
-          "prior_share": 18.4,
-          "change": 5.8
+          "change": 6.5
         },
         {
           "theme": "interactive_exhibits",
-          "current": 88,
-          "prior": 173,
-          "current_share": 41.7,
-          "prior_share": 36.6,
-          "change": 5.1
+          "current": 85,
+          "prior": 172,
+          "current_share": 41.9,
+          "prior_share": 36.7,
+          "change": 5.2
         },
         {
           "theme": "crowding",
           "current": 7,
-          "prior": 40,
-          "current_share": 3.3,
-          "prior_share": 8.5,
-          "change": -5.1
+          "prior": 39,
+          "current_share": 3.4,
+          "prior_share": 8.3,
+          "change": -4.9
         },
         {
           "theme": "ticket_pricing",
-          "current": 4,
+          "current": 3,
           "prior": 28,
-          "current_share": 1.9,
-          "prior_share": 5.9,
-          "change": -4.0
+          "current_share": 1.5,
+          "prior_share": 6.0,
+          "change": -4.5
         },
         {
           "theme": "queues",
           "current": 0,
-          "prior": 18,
+          "prior": 17,
           "current_share": 0.0,
-          "prior_share": 3.8,
-          "change": -3.8
+          "prior_share": 3.6,
+          "change": -3.6
         },
         {
           "theme": "sellouts",
@@ -854,48 +831,72 @@
           "theme": "families",
           "current": 13,
           "prior": 43,
-          "current_share": 6.2,
-          "prior_share": 9.1,
-          "change": -2.9
+          "current_share": 6.4,
+          "prior_share": 9.2,
+          "change": -2.8
+        },
+        {
+          "theme": "dwell_time",
+          "current": 18,
+          "prior": 30,
+          "current_share": 8.9,
+          "prior_share": 6.4,
+          "change": 2.5
+        },
+        {
+          "theme": "ai_criticism",
+          "current": 15,
+          "prior": 45,
+          "current_share": 7.4,
+          "prior_share": 9.6,
+          "change": -2.2
+        },
+        {
+          "theme": "conservation_message",
+          "current": 7,
+          "prior": 6,
+          "current_share": 3.4,
+          "prior_share": 1.3,
+          "change": 2.2
         },
         {
           "theme": "grounds_conduct",
           "current": 2,
           "prior": 15,
-          "current_share": 0.9,
+          "current_share": 1.0,
           "prior_share": 3.2,
           "change": -2.2
-        },
-        {
-          "theme": "dwell_time",
-          "current": 18,
-          "prior": 31,
-          "current_share": 8.5,
-          "prior_share": 6.6,
-          "change": 2.0
-        },
-        {
-          "theme": "food_beverage",
-          "current": 14,
-          "prior": 23,
-          "current_share": 6.6,
-          "prior_share": 4.9,
-          "change": 1.8
-        },
-        {
-          "theme": "conservation_message",
-          "current": 7,
-          "prior": 7,
-          "current_share": 3.3,
-          "prior_share": 1.5,
-          "change": 1.8
         },
         {
           "theme": "landscape",
           "current": 20,
           "prior": 37,
-          "current_share": 9.5,
-          "prior_share": 7.8,
+          "current_share": 9.9,
+          "prior_share": 7.9,
+          "change": 2.0
+        },
+        {
+          "theme": "rooftop",
+          "current": 7,
+          "prior": 25,
+          "current_share": 3.4,
+          "prior_share": 5.3,
+          "change": -1.9
+        },
+        {
+          "theme": "drive_market",
+          "current": 5,
+          "prior": 3,
+          "current_share": 2.5,
+          "prior_share": 0.6,
+          "change": 1.8
+        },
+        {
+          "theme": "food_beverage",
+          "current": 13,
+          "prior": 22,
+          "current_share": 6.4,
+          "prior_share": 4.7,
           "change": 1.7
         },
         {
@@ -907,44 +908,28 @@
           "change": -1.7
         },
         {
-          "theme": "drive_market",
+          "theme": "wayfinding_signage",
           "current": 5,
-          "prior": 4,
-          "current_share": 2.4,
-          "prior_share": 0.8,
-          "change": 1.5
+          "prior": 19,
+          "current_share": 2.5,
+          "prior_share": 4.1,
+          "change": -1.6
         },
         {
-          "theme": "visitor_flow",
-          "current": 6,
-          "prior": 20,
-          "current_share": 2.8,
-          "prior_share": 4.2,
-          "change": -1.4
-        },
-        {
-          "theme": "rooftop",
-          "current": 8,
-          "prior": 24,
-          "current_share": 3.8,
-          "prior_share": 5.1,
+          "theme": "parking",
+          "current": 9,
+          "prior": 27,
+          "current_share": 4.4,
+          "prior_share": 5.8,
           "change": -1.3
         },
         {
-          "theme": "boardwalk_trails",
-          "current": 11,
-          "prior": 19,
-          "current_share": 5.2,
-          "prior_share": 4.0,
+          "theme": "age_tiers",
+          "current": 8,
+          "prior": 13,
+          "current_share": 3.9,
+          "prior_share": 2.8,
           "change": 1.2
-        },
-        {
-          "theme": "restrooms",
-          "current": 2,
-          "prior": 10,
-          "current_share": 0.9,
-          "prior_share": 2.1,
-          "change": -1.2
         },
         {
           "theme": "peer_comparison",
@@ -955,76 +940,76 @@
           "change": -1.2
         },
         {
+          "theme": "visitor_flow",
+          "current": 6,
+          "prior": 19,
+          "current_share": 3.0,
+          "prior_share": 4.1,
+          "change": -1.1
+        },
+        {
           "theme": "retail_pricing",
           "current": 4,
           "prior": 4,
-          "current_share": 1.9,
-          "prior_share": 0.8,
+          "current_share": 2.0,
+          "prior_share": 0.9,
           "change": 1.1
         },
         {
-          "theme": "ai_criticism",
-          "current": 17,
-          "prior": 43,
-          "current_share": 8.1,
-          "prior_share": 9.1,
-          "change": -1.0
-        },
-        {
-          "theme": "age_tiers",
+          "theme": "retail",
           "current": 8,
-          "prior": 13,
-          "current_share": 3.8,
-          "prior_share": 2.7,
+          "prior": 14,
+          "current_share": 3.9,
+          "prior_share": 3.0,
           "change": 1.0
         },
         {
-          "theme": "wayfinding_signage",
-          "current": 6,
-          "prior": 18,
-          "current_share": 2.8,
-          "prior_share": 3.8,
-          "change": -1.0
-        },
-        {
-          "theme": "value_for_money",
-          "current": 1,
-          "prior": 7,
-          "current_share": 0.5,
-          "prior_share": 1.5,
-          "change": -1.0
-        },
-        {
-          "theme": "parking",
-          "current": 10,
-          "prior": 26,
-          "current_share": 4.7,
-          "prior_share": 5.5,
-          "change": -0.8
+          "theme": "restrooms",
+          "current": 2,
+          "prior": 9,
+          "current_share": 1.0,
+          "prior_share": 1.9,
+          "change": -0.9
         },
         {
           "theme": "staff_training",
           "current": 0,
           "prior": 4,
           "current_share": 0.0,
-          "prior_share": 0.8,
-          "change": -0.8
+          "prior_share": 0.9,
+          "change": -0.9
         },
         {
           "theme": "guided_tours",
           "current": 5,
           "prior": 8,
-          "current_share": 2.4,
+          "current_share": 2.5,
           "prior_share": 1.7,
+          "change": 0.8
+        },
+        {
+          "theme": "value_for_money",
+          "current": 1,
+          "prior": 6,
+          "current_share": 0.5,
+          "prior_share": 1.3,
+          "change": -0.8
+        },
+        {
+          "theme": "boardwalk_trails",
+          "current": 10,
+          "prior": 20,
+          "current_share": 4.9,
+          "prior_share": 4.3,
           "change": 0.7
         },
         {
-          "theme": "retail",
-          "current": 8,
-          "prior": 15,
-          "current_share": 3.8,
-          "prior_share": 3.2,
-          "change": 0.6
+          "theme": "accessibility",
+          "current": 4,
+          "prior": 12,
+          "current_share": 2.0,
+          "prior_share": 2.6,
+          "change": -0.6
         },
         {
           "theme": "walkup_expectations",
@@ -1036,11 +1021,11 @@
         },
         {
           "theme": "interpretation",
-          "current": 24,
-          "prior": 52,
-          "current_share": 11.4,
-          "prior_share": 11.0,
-          "change": 0.4
+          "current": 23,
+          "prior": 51,
+          "current_share": 11.3,
+          "prior_share": 10.9,
+          "change": 0.5
         },
         {
           "theme": "media_driven_awareness",
@@ -1051,20 +1036,12 @@
           "change": -0.4
         },
         {
-          "theme": "accessibility",
-          "current": 5,
-          "prior": 12,
-          "current_share": 2.4,
-          "prior_share": 2.5,
-          "change": -0.2
-        },
-        {
           "theme": "staff",
           "current": 11,
           "prior": 24,
-          "current_share": 5.2,
+          "current_share": 5.4,
           "prior_share": 5.1,
-          "change": 0.1
+          "change": 0.3
         },
         {
           "theme": "capacity",
@@ -1079,64 +1056,64 @@
     "90": {
       "days": 90,
       "range": [
-        "2026-09-09",
-        "2026-12-07"
+        "2026-09-10",
+        "2026-12-08"
       ],
       "prior_range": [
-        "2026-06-11",
-        "2026-09-08"
+        "2026-06-12",
+        "2026-09-09"
       ],
       "current": {
-        "count": 435,
-        "rated_count": 433,
-        "average": 4.73,
+        "count": 421,
+        "rated_count": 419,
+        "average": 4.74,
         "distribution": {
           "1": 15,
           "2": 7,
-          "3": 8,
-          "4": 19,
-          "5": 384
+          "3": 6,
+          "4": 17,
+          "5": 374
         },
-        "pct_5_star": 88.7,
-        "pct_low": 6.9,
+        "pct_5_star": 89.3,
+        "pct_low": 6.7,
         "by_source": {
-          "google": 386,
-          "tripadvisor": 36,
+          "google": 374,
+          "tripadvisor": 34,
           "facebook": 2,
           "yelp": 11
         },
         "sentiment": {
-          "positive_with_criticism": 74,
-          "positive": 312,
-          "mixed": 27,
+          "positive_with_criticism": 70,
+          "positive": 303,
+          "mixed": 26,
           "negative": 22
         },
         "themes": {
-          "interactive_exhibits": 175,
-          "architecture": 93,
-          "interpretation": 54,
-          "landscape": 47,
-          "timed_entry": 37,
-          "ai_criticism": 35,
-          "dwell_time": 33,
-          "families": 28,
-          "parking": 27,
-          "crowding": 26,
+          "interactive_exhibits": 172,
+          "architecture": 91,
+          "interpretation": 52,
+          "landscape": 46,
+          "timed_entry": 36,
+          "ai_criticism": 34,
+          "dwell_time": 29,
+          "families": 27,
+          "parking": 26,
           "food_beverage": 25,
+          "crowding": 25,
           "boardwalk_trails": 23,
-          "historical_balance": 23,
+          "historical_balance": 22,
           "rooftop": 20,
-          "ticket_pricing": 20,
-          "staff": 19,
-          "retail": 16,
+          "staff": 18,
+          "ticket_pricing": 18,
+          "retail": 15,
           "visitor_flow": 15,
-          "wayfinding_signage": 14,
           "conservation_message": 13,
           "age_tiers": 12,
-          "accessibility": 11,
+          "wayfinding_signage": 12,
           "grounds_conduct": 11,
-          "sellouts": 9,
+          "accessibility": 10,
           "guided_tours": 8,
+          "sellouts": 8,
           "peer_comparison": 7,
           "restrooms": 7,
           "queues": 7,
@@ -1150,62 +1127,62 @@
           "walkup_expectations": 1,
           "staff_training": 1
         },
-        "unanswered": 11
+        "unanswered": 10
       },
       "prior": {
-        "count": 595,
-        "rated_count": 593,
+        "count": 609,
+        "rated_count": 607,
         "average": 4.68,
         "distribution": {
           "1": 19,
           "2": 15,
-          "3": 17,
-          "4": 35,
-          "5": 507
+          "3": 19,
+          "4": 37,
+          "5": 517
         },
-        "pct_5_star": 85.5,
-        "pct_low": 8.6,
+        "pct_5_star": 85.2,
+        "pct_low": 8.7,
         "by_source": {
-          "google": 542,
-          "tripadvisor": 42,
+          "tripadvisor": 44,
+          "google": 554,
           "yelp": 9,
           "facebook": 2
         },
         "sentiment": {
-          "positive": 447,
-          "mixed": 27,
-          "negative": 31,
-          "positive_with_criticism": 90
+          "positive_with_criticism": 94,
+          "mixed": 28,
+          "positive": 456,
+          "negative": 31
         },
         "themes": {
-          "interactive_exhibits": 211,
-          "architecture": 102,
-          "families": 67,
-          "ai_criticism": 66,
-          "landscape": 56,
-          "interpretation": 53,
-          "timed_entry": 52,
-          "dwell_time": 41,
-          "crowding": 32,
-          "staff": 31,
+          "interactive_exhibits": 214,
+          "architecture": 104,
+          "families": 68,
+          "ai_criticism": 67,
+          "landscape": 57,
+          "interpretation": 55,
+          "timed_entry": 53,
+          "dwell_time": 45,
+          "crowding": 33,
+          "staff": 32,
           "food_beverage": 27,
           "age_tiers": 26,
-          "ticket_pricing": 23,
+          "ticket_pricing": 25,
           "rooftop": 22,
+          "retail": 19,
           "visitor_flow": 19,
           "boardwalk_trails": 19,
-          "retail": 18,
           "queues": 18,
+          "parking": 17,
           "grounds_conduct": 17,
-          "parking": 16,
-          "historical_balance": 15,
+          "historical_balance": 16,
+          "wayfinding_signage": 13,
+          "accessibility": 11,
           "guided_tours": 11,
-          "wayfinding_signage": 11,
           "security_screening": 11,
-          "accessibility": 10,
           "restrooms": 8,
+          "sellouts": 7,
           "conservation_message": 7,
-          "sellouts": 6,
           "drive_market": 6,
           "retail_pricing": 6,
           "value_for_money": 6,
@@ -1217,126 +1194,134 @@
           "capacity": 2,
           "international_visitor": 1
         },
-        "unanswered": 11
+        "unanswered": 12
       },
       "delta": {
-        "count": -160,
-        "average": 0.05,
-        "pct_5_star": 3.2,
-        "pct_low": -1.7
+        "count": -188,
+        "average": 0.06,
+        "pct_5_star": 4.1,
+        "pct_low": -2.0
       },
       "theme_movement": [
         {
           "theme": "interactive_exhibits",
-          "current": 175,
-          "prior": 211,
-          "current_share": 40.2,
-          "prior_share": 35.5,
-          "change": 4.8
+          "current": 172,
+          "prior": 214,
+          "current_share": 40.9,
+          "prior_share": 35.1,
+          "change": 5.7
         },
         {
           "theme": "families",
-          "current": 28,
-          "prior": 67,
+          "current": 27,
+          "prior": 68,
           "current_share": 6.4,
-          "prior_share": 11.3,
+          "prior_share": 11.2,
           "change": -4.8
         },
         {
           "theme": "architecture",
-          "current": 93,
-          "prior": 102,
-          "current_share": 21.4,
+          "current": 91,
+          "prior": 104,
+          "current_share": 21.6,
           "prior_share": 17.1,
-          "change": 4.2
-        },
-        {
-          "theme": "interpretation",
-          "current": 54,
-          "prior": 53,
-          "current_share": 12.4,
-          "prior_share": 8.9,
-          "change": 3.5
+          "change": 4.5
         },
         {
           "theme": "parking",
-          "current": 27,
-          "prior": 16,
+          "current": 26,
+          "prior": 17,
           "current_share": 6.2,
-          "prior_share": 2.7,
-          "change": 3.5
+          "prior_share": 2.8,
+          "change": 3.4
+        },
+        {
+          "theme": "interpretation",
+          "current": 52,
+          "prior": 55,
+          "current_share": 12.4,
+          "prior_share": 9.0,
+          "change": 3.3
         },
         {
           "theme": "ai_criticism",
-          "current": 35,
-          "prior": 66,
-          "current_share": 8.0,
-          "prior_share": 11.1,
-          "change": -3.0
+          "current": 34,
+          "prior": 67,
+          "current_share": 8.1,
+          "prior_share": 11.0,
+          "change": -2.9
         },
         {
           "theme": "historical_balance",
-          "current": 23,
-          "prior": 15,
-          "current_share": 5.3,
-          "prior_share": 2.5,
-          "change": 2.8
+          "current": 22,
+          "prior": 16,
+          "current_share": 5.2,
+          "prior_share": 2.6,
+          "change": 2.6
         },
         {
           "theme": "boardwalk_trails",
           "current": 23,
           "prior": 19,
-          "current_share": 5.3,
-          "prior_share": 3.2,
-          "change": 2.1
+          "current_share": 5.5,
+          "prior_share": 3.1,
+          "change": 2.3
         },
         {
           "theme": "conservation_message",
           "current": 13,
           "prior": 7,
-          "current_share": 3.0,
-          "prior_share": 1.2,
-          "change": 1.8
-        },
-        {
-          "theme": "age_tiers",
-          "current": 12,
-          "prior": 26,
-          "current_share": 2.8,
-          "prior_share": 4.4,
-          "change": -1.6
+          "current_share": 3.1,
+          "prior_share": 1.1,
+          "change": 1.9
         },
         {
           "theme": "landscape",
-          "current": 47,
-          "prior": 56,
-          "current_share": 10.8,
+          "current": 46,
+          "prior": 57,
+          "current_share": 10.9,
           "prior_share": 9.4,
-          "change": 1.4
-        },
-        {
-          "theme": "wayfinding_signage",
-          "current": 14,
-          "prior": 11,
-          "current_share": 3.2,
-          "prior_share": 1.8,
-          "change": 1.4
-        },
-        {
-          "theme": "queues",
-          "current": 7,
-          "prior": 18,
-          "current_share": 1.6,
-          "prior_share": 3.0,
-          "change": -1.4
+          "change": 1.6
         },
         {
           "theme": "food_beverage",
           "current": 25,
           "prior": 27,
-          "current_share": 5.7,
-          "prior_share": 4.5,
+          "current_share": 5.9,
+          "prior_share": 4.4,
+          "change": 1.5
+        },
+        {
+          "theme": "age_tiers",
+          "current": 12,
+          "prior": 26,
+          "current_share": 2.9,
+          "prior_share": 4.3,
+          "change": -1.4
+        },
+        {
+          "theme": "queues",
+          "current": 7,
+          "prior": 18,
+          "current_share": 1.7,
+          "prior_share": 3.0,
+          "change": -1.3
+        },
+        {
+          "theme": "peer_comparison",
+          "current": 7,
+          "prior": 3,
+          "current_share": 1.7,
+          "prior_share": 0.5,
           "change": 1.2
+        },
+        {
+          "theme": "rooftop",
+          "current": 20,
+          "prior": 22,
+          "current_share": 4.8,
+          "prior_share": 3.6,
+          "change": 1.1
         },
         {
           "theme": "security_screening",
@@ -1344,23 +1329,15 @@
           "prior": 11,
           "current_share": 0.7,
           "prior_share": 1.8,
-          "change": -1.2
+          "change": -1.1
         },
         {
-          "theme": "sellouts",
-          "current": 9,
-          "prior": 6,
-          "current_share": 2.1,
-          "prior_share": 1.0,
-          "change": 1.1
-        },
-        {
-          "theme": "peer_comparison",
-          "current": 7,
-          "prior": 3,
-          "current_share": 1.6,
-          "prior_share": 0.5,
-          "change": 1.1
+          "theme": "staff",
+          "current": 18,
+          "prior": 32,
+          "current_share": 4.3,
+          "prior_share": 5.3,
+          "change": -1.0
         },
         {
           "theme": "data_privacy",
@@ -1371,60 +1348,44 @@
           "change": -1.0
         },
         {
-          "theme": "rooftop",
-          "current": 20,
-          "prior": 22,
-          "current_share": 4.6,
-          "prior_share": 3.7,
-          "change": 0.9
-        },
-        {
-          "theme": "staff",
-          "current": 19,
-          "prior": 31,
-          "current_share": 4.4,
-          "prior_share": 5.2,
-          "change": -0.8
-        },
-        {
-          "theme": "accessibility",
-          "current": 11,
-          "prior": 10,
-          "current_share": 2.5,
-          "prior_share": 1.7,
+          "theme": "sellouts",
+          "current": 8,
+          "prior": 7,
+          "current_share": 1.9,
+          "prior_share": 1.1,
           "change": 0.8
         },
         {
+          "theme": "wayfinding_signage",
+          "current": 12,
+          "prior": 13,
+          "current_share": 2.9,
+          "prior_share": 2.1,
+          "change": 0.7
+        },
+        {
+          "theme": "accessibility",
+          "current": 10,
+          "prior": 11,
+          "current_share": 2.4,
+          "prior_share": 1.8,
+          "change": 0.6
+        },
+        {
           "theme": "dwell_time",
-          "current": 33,
-          "prior": 41,
-          "current_share": 7.6,
-          "prior_share": 6.9,
-          "change": 0.7
-        },
-        {
-          "theme": "ticket_pricing",
-          "current": 20,
-          "prior": 23,
-          "current_share": 4.6,
-          "prior_share": 3.9,
-          "change": 0.7
-        },
-        {
-          "theme": "retail",
-          "current": 16,
-          "prior": 18,
-          "current_share": 3.7,
-          "prior_share": 3.0,
-          "change": 0.7
+          "current": 29,
+          "prior": 45,
+          "current_share": 6.9,
+          "prior_share": 7.4,
+          "change": -0.5
         },
         {
           "theme": "crowding",
-          "current": 26,
-          "prior": 32,
-          "current_share": 6.0,
+          "current": 25,
+          "prior": 33,
+          "current_share": 5.9,
           "prior_share": 5.4,
-          "change": 0.6
+          "change": 0.5
         },
         {
           "theme": "media_driven_awareness",
@@ -1433,6 +1394,22 @@
           "current_share": 0.5,
           "prior_share": 0.0,
           "change": 0.5
+        },
+        {
+          "theme": "retail",
+          "current": 15,
+          "prior": 19,
+          "current_share": 3.6,
+          "prior_share": 3.1,
+          "change": 0.4
+        },
+        {
+          "theme": "visitor_flow",
+          "current": 15,
+          "prior": 19,
+          "current_share": 3.6,
+          "prior_share": 3.1,
+          "change": 0.4
         },
         {
           "theme": "retail_pricing",
@@ -1451,26 +1428,10 @@
           "change": -0.4
         },
         {
-          "theme": "visitor_flow",
-          "current": 15,
-          "prior": 19,
-          "current_share": 3.4,
-          "prior_share": 3.2,
-          "change": 0.3
-        },
-        {
-          "theme": "grounds_conduct",
-          "current": 11,
-          "prior": 17,
-          "current_share": 2.5,
-          "prior_share": 2.9,
-          "change": -0.3
-        },
-        {
           "theme": "restrooms",
           "current": 7,
           "prior": 8,
-          "current_share": 1.6,
+          "current_share": 1.7,
           "prior_share": 1.3,
           "change": 0.3
         },
@@ -1492,26 +1453,50 @@
         },
         {
           "theme": "timed_entry",
-          "current": 37,
-          "prior": 52,
-          "current_share": 8.5,
+          "current": 36,
+          "prior": 53,
+          "current_share": 8.6,
           "prior_share": 8.7,
+          "change": -0.2
+        },
+        {
+          "theme": "ticket_pricing",
+          "current": 18,
+          "prior": 25,
+          "current_share": 4.3,
+          "prior_share": 4.1,
+          "change": 0.2
+        },
+        {
+          "theme": "grounds_conduct",
+          "current": 11,
+          "prior": 17,
+          "current_share": 2.6,
+          "prior_share": 2.8,
           "change": -0.2
         },
         {
           "theme": "drive_market",
           "current": 5,
           "prior": 6,
-          "current_share": 1.1,
+          "current_share": 1.2,
           "prior_share": 1.0,
-          "change": 0.1
+          "change": 0.2
         },
         {
           "theme": "value_for_money",
           "current": 5,
           "prior": 6,
-          "current_share": 1.1,
+          "current_share": 1.2,
           "prior_share": 1.0,
+          "change": 0.2
+        },
+        {
+          "theme": "guided_tours",
+          "current": 8,
+          "prior": 11,
+          "current_share": 1.9,
+          "prior_share": 1.8,
           "change": 0.1
         },
         {
@@ -1521,14 +1506,6 @@
           "current_share": 0.5,
           "prior_share": 0.3,
           "change": 0.1
-        },
-        {
-          "theme": "guided_tours",
-          "current": 8,
-          "prior": 11,
-          "current_share": 1.8,
-          "prior_share": 1.8,
-          "change": -0.0
         }
       ]
     }
@@ -1550,8 +1527,8 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205M05EUnliWGw0WkMxcFIzSnZObXQxU2sxR1ExRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOm93NDRybXl4ZC1pR3JvNmt1Sk1GQ1E%7C%7C?hl=en",
       "tier": "critical",
       "sla_days": 1,
-      "age_days": 59,
-      "overdue_by": 58
+      "age_days": 60,
+      "overdue_by": 59
     },
     {
       "id": "facebook-2026-08-18-92d466aa",
@@ -1570,8 +1547,8 @@
       "url": "https://www.facebook.com/bennjamyn/posts/pfbid0dywhJuT3RqfMAzRBYPzax6xe3nE61eCNTDh6iBHEdRomsnsHtHEGcmCu2BjWUh6pl",
       "tier": "negative",
       "sla_days": 3,
-      "age_days": 111,
-      "overdue_by": 108
+      "age_days": 112,
+      "overdue_by": 109
     },
     {
       "id": "google-2026-08-18-0b92d954",
@@ -1593,8 +1570,8 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25nd2NXRmlRVk5mYW5sSE9VYzFaWEV3WTFjd1FYYxAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOngwcWFiQVNfanlHOUc1ZXEwY1cwQXc%7C%7C?hl=en",
       "tier": "positive_with_criticism",
       "sla_days": 7,
-      "age_days": 111,
-      "overdue_by": 104
+      "age_days": 112,
+      "overdue_by": 105
     },
     {
       "id": "google-2026-10-10-faaf574d",
@@ -1616,8 +1593,8 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25RdGFHWXRSMXBxWVVZelRIY3lRbGhOVWtSeFNrRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnQtaGYtR1pqYUYzTHcyQlhNUkRxSkE%7C%7C?hl=en",
       "tier": "positive_with_criticism",
       "sla_days": 7,
-      "age_days": 58,
-      "overdue_by": 51
+      "age_days": 59,
+      "overdue_by": 52
     },
     {
       "id": "google-2026-11-10-fbe9ce12",
@@ -1636,8 +1613,8 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21jNVVuSlFjWHBRU2tjd1pXd3lNMnhoVWxCeVoyYxAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOmc5UnJQcXpQSkcwZWwyM2xhUlByZ2c%7C%7C?hl=en-US",
       "tier": "positive_with_criticism",
       "sla_days": 7,
-      "age_days": 27,
-      "overdue_by": 20
+      "age_days": 28,
+      "overdue_by": 21
     },
     {
       "id": "google-2026-11-15-fd7c3a45",
@@ -1656,8 +1633,8 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1TVEybHBlRmMxUjA4dFRFUjZkV2g2UmxWYVJWRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOk5MQ2lpeFc1R08tTER6dWh6RlVaRVE%7C%7C?hl=en-US",
       "tier": "positive_with_criticism",
       "sla_days": 7,
-      "age_days": 22,
-      "overdue_by": 15
+      "age_days": 23,
+      "overdue_by": 16
     },
     {
       "id": "google-2026-12-07-d53a11c0",
@@ -1675,8 +1652,8 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGcGJVRjNSREpNVVcxVFVIbGhabEZtUTJGRGFWRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOlFpbUF3RDJMUW1TUHlhZlFmQ2FDaVE%7C%7C?hl=en-US",
       "tier": "positive_with_criticism",
       "sla_days": 7,
-      "age_days": 0,
-      "overdue_by": -7
+      "age_days": 1,
+      "overdue_by": -6
     }
   ],
   "closed_without_reply": [
@@ -1706,13 +1683,6 @@
     }
   ],
   "series": [
-    {
-      "date": "2026-06-10",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": null,
-      "trailing_30_count": 0
-    },
     {
       "date": "2026-06-11",
       "count": 0,
@@ -2972,6 +2942,13 @@
       "average": 5.0,
       "trailing_30_average": 4.98,
       "trailing_30_count": 60
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 4.98,
+      "trailing_30_count": 55
     }
   ],
   "sla": {
@@ -3784,9 +3761,9 @@
   "briefs": {
     "7": {
       "window": "7",
-      "headline": "Ratings holding at 5.0 across 10 reviews",
+      "headline": "Ratings holding at 5.0 across 9 reviews",
       "paragraphs": [
-        "10 reviews in the last 7 days, up 5 on the previous 7 days. The average is essentially unchanged. 0.0% rated three stars or below.",
+        "9 reviews in the last 7 days, up 5 on the previous 7 days. The average is essentially unchanged. 0.0% rated three stars or below.",
         "Visitors are consistently praising the interactive exhibits, the building and the walking paths. The AI experience continues to divide a small minority: 101 reviews to date name it as the reason for a low rating, against heavy praise for the same feature. Low volume, but it is the most likely subject of a critical feature story.",
         "No complaint appears often enough in this window to form a pattern worth acting on. Separately, 7 reviews are waiting on a reply and 6 are past our own service level."
       ],
@@ -3796,7 +3773,7 @@
         "20 reviews predate public opening, averaging 4.4. These are press, donor and Founding Member previews. They count toward all-time figures but are held out of the response queue."
       ],
       "stats": {
-        "count": 10,
+        "count": 9,
         "average": 5.0,
         "count_delta": 5,
         "average_delta": 0.0,
@@ -3807,9 +3784,9 @@
     },
     "30": {
       "window": "30",
-      "headline": "Ratings holding at 4.98 across 56 reviews",
+      "headline": "Ratings holding at 4.98 across 54 reviews",
       "paragraphs": [
-        "56 reviews in the last 30 days, down 99 on the previous 30 days. The average is up 0.24. 0.0% rated three stars or below.",
+        "54 reviews in the last 30 days, down 95 on the previous 30 days. The average is up 0.2. 0.0% rated three stars or below.",
         "Visitors are consistently praising the interactive exhibits, the building and the setting. The AI experience continues to divide a small minority: 101 reviews to date name it as the reason for a low rating, against heavy praise for the same feature. Low volume, but it is the most likely subject of a critical feature story.",
         "No complaint appears often enough in this window to form a pattern worth acting on. Separately, 7 reviews are waiting on a reply and 6 are past our own service level."
       ],
@@ -3819,10 +3796,10 @@
         "20 reviews predate public opening, averaging 4.4. These are press, donor and Founding Member previews. They count toward all-time figures but are held out of the response queue."
       ],
       "stats": {
-        "count": 56,
+        "count": 54,
         "average": 4.98,
-        "count_delta": -99,
-        "average_delta": 0.24,
+        "count_delta": -95,
+        "average_delta": 0.2,
         "pct_low": 0.0,
         "unanswered": 7,
         "overdue": 6
@@ -3830,11 +3807,11 @@
     },
     "60": {
       "window": "60",
-      "headline": "Ratings holding at 4.8 across 211 reviews",
+      "headline": "Ratings holding at 4.83 across 203 reviews",
       "paragraphs": [
-        "211 reviews in the last 60 days, down 262 on the previous 60 days. The average is up 0.19. 4.8% rated three stars or below.",
+        "203 reviews in the last 60 days, down 266 on the previous 60 days. The average is up 0.24. 4.0% rated three stars or below.",
         "Visitors are consistently praising the interactive exhibits, the building and the setting. The AI experience is the sharpest split in the feedback: it is the most praised feature in the building and the named reason for 4 low ratings in this window.",
-        "The complaints that cost us stars cluster tightly. The most frequent is the reaction against the AI experience (4 mentions), followed by wayfinding and signage and crowding inside the galleries. These are operational and messaging fixes rather than problems with the experience itself, which is the better problem to have. Separately, 7 reviews are waiting on a reply and 6 are past our own service level."
+        "The complaints that cost us stars cluster tightly. The most frequent is the reaction against the AI experience (4 mentions), followed by crowding inside the galleries and how visitors move through the galleries. These are operational and messaging fixes rather than problems with the experience itself, which is the better problem to have. Separately, 7 reviews are waiting on a reply and 6 are past our own service level."
       ],
       "coverage_warning": null,
       "actions": [
@@ -3843,15 +3820,15 @@
           "mentions": 4
         },
         {
-          "issue": "wayfinding and signage",
-          "mentions": 2
-        },
-        {
           "issue": "crowding inside the galleries",
           "mentions": 1
         },
         {
           "issue": "how visitors move through the galleries",
+          "mentions": 1
+        },
+        {
+          "issue": "wayfinding and signage",
           "mentions": 1
         }
       ],
@@ -3859,20 +3836,20 @@
         "20 reviews predate public opening, averaging 4.4. These are press, donor and Founding Member previews. They count toward all-time figures but are held out of the response queue."
       ],
       "stats": {
-        "count": 211,
-        "average": 4.8,
-        "count_delta": -262,
-        "average_delta": 0.19,
-        "pct_low": 4.8,
+        "count": 203,
+        "average": 4.83,
+        "count_delta": -266,
+        "average_delta": 0.24,
+        "pct_low": 4.0,
         "unanswered": 7,
         "overdue": 6
       }
     },
     "90": {
       "window": "90",
-      "headline": "Ratings holding at 4.73 across 435 reviews",
+      "headline": "Ratings holding at 4.74 across 421 reviews",
       "paragraphs": [
-        "435 reviews in the last 90 days, down 160 on the previous 90 days. The average is up 0.05. 6.9% rated three stars or below.",
+        "421 reviews in the last 90 days, down 188 on the previous 90 days. The average is up 0.06. 6.7% rated three stars or below.",
         "Visitors are consistently praising the interactive exhibits, the building and the setting. The AI experience is the sharpest split in the feedback: it is the most praised feature in the building and the named reason for 7 low ratings in this window.",
         "The complaints that cost us stars cluster tightly. The most frequent is the reaction against the AI experience (7 mentions), followed by confusion about timed entry and parking capacity. These are operational and messaging fixes rather than problems with the experience itself, which is the better problem to have. Separately, 7 reviews are waiting on a reply and 6 are past our own service level."
       ],
@@ -3888,22 +3865,22 @@
         },
         {
           "issue": "parking capacity",
-          "mentions": 6
+          "mentions": 5
         },
         {
-          "issue": "wayfinding and signage",
-          "mentions": 5
+          "issue": "crowding inside the galleries",
+          "mentions": 4
         }
       ],
       "notes": [
         "20 reviews predate public opening, averaging 4.4. These are press, donor and Founding Member previews. They count toward all-time figures but are held out of the response queue."
       ],
       "stats": {
-        "count": 435,
-        "average": 4.73,
-        "count_delta": -160,
-        "average_delta": 0.05,
-        "pct_low": 6.9,
+        "count": 421,
+        "average": 4.74,
+        "count_delta": -188,
+        "average_delta": 0.06,
+        "pct_low": 6.7,
         "unanswered": 7,
         "overdue": 6
       }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "note": "Curated pull quotes for the public widget. Every quote is a verbatim substring of the review it came from — see collector/pullquotes.py. Remove one by deleting its object and running --rebuild.",
   "rejected_last_run": [
     {
@@ -63,9 +63,9 @@
       "offered": "the scenery surrounding the library is stunning."
     },
     {
-      "id": "tripadvisor-2026-10-27-1153661c",
-      "reason": "length 58 outside 60-220",
-      "offered": "Stayed about a total of 5 hours. Highly enjoyed the visit."
+      "id": "google-2026-10-29-f935e5d4",
+      "reason": "length 42 outside 60-220",
+      "offered": "We had fun with all the interactive parts."
     },
     {
       "id": "tripadvisor-2026-10-26-94adbb44",
@@ -89,8 +89,8 @@
     },
     {
       "id": "google-2026-10-24-68a1b42c",
-      "reason": "length 49 outside 60-220",
-      "offered": "flow was well planned and kids will not be bored."
+      "reason": "length 53 outside 60-220",
+      "offered": "The flow was well planned and kids will not be bored."
     },
     {
       "id": "google-2026-10-15-b22a1421",
@@ -115,8 +115,12 @@
   ],
   "cut_by_critic_last_run": [
     {
+      "quote": "It was informative, interactive, fun, wonderful greeters, everything was perfect!",
+      "reason": "Mentions 'wonderful greeters' which names staff members."
+    },
+    {
       "quote": "My entry time was at 1:30pm on a Saturday, and I stayed inside until 4:10pm, then explored the rooftop gardens and trail, and the boardwalk trail.",
-      "reason": "Mentions specific entry time and duration of visit, which is not allowed."
+      "reason": "Mentions specific entry time and duration of visit, which is akin to registration or timing details."
     },
     {
       "quote": "The displayed are all explained and many are inter active with the viewer.",
@@ -124,35 +128,27 @@
     },
     {
       "quote": "We especially enjoyed the computer generated hollow gram of TR that U could as him questions and he would reply !",
-      "reason": "Contains informal language and spelling errors: 'hollow gram' instead of 'hologram', 'U' instead of 'you'."
+      "reason": "Contains typos: 'hollow gram' should be 'hologram', 'U' should be 'you'."
     },
     {
-      "quote": "Kids and adults had so much fun. We could have spent another 2 hours there if we wanted!",
-      "reason": "Mentions hypothetical extended visit time, which is not allowed."
+      "quote": "My favorite spot in the museum was visiting Teddy in his office and asking him questions!",
+      "reason": "Mentions asking questions to 'Teddy' which is a staff member or character name."
     },
     {
       "quote": "Full of lots of information as well as artifacts, interactive activities that seem to appeal to adults and kids, and a good restaurant for lunch or a snack while you are there.",
-      "reason": "Mentions a restaurant and food options, which is not allowed."
-    },
-    {
-      "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
-      "reason": "Mentions photographs of visitors, which is not allowed."
-    },
-    {
-      "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
-      "reason": "Mentions photographs of visitors, which is not allowed."
+      "reason": "Mentions a restaurant on site, which is not allowed."
     },
     {
       "quote": "So many families and school kids were there to absorb and participate since teacher conferences were going on in area districts.",
-      "reason": "Mentions school kids and teacher conferences, which is not clearly promotional or compelling for a stranger to visit."
+      "reason": "Mentions external events (teacher conferences) unrelated to the library experience."
     },
     {
       "quote": "Artificial intelligence Roosevelt exhibit lets you ask him questions and makes photos of you in the time period.",
-      "reason": "Mentions photographs of visitors, which is not allowed."
+      "reason": "Mentions photos of visitors, which is disallowed."
     },
     {
-      "quote": "FABULOUS! LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
-      "reason": "Contains spelling errors and typos."
+      "quote": "LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
+      "reason": "Contains multiple spelling errors and mentions photos of visitors."
     },
     {
       "quote": "Truly, one of the most complete National Park experiences obe could have.",
