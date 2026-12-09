@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "note": "Curated pull quotes for the public widget. Every quote is a verbatim substring of the review it came from — see collector/pullquotes.py. Remove one by deleting its object and running --rebuild.",
   "rejected_last_run": [
     {
@@ -63,11 +63,6 @@
       "offered": "the scenery surrounding the library is stunning."
     },
     {
-      "id": "google-2026-10-29-f935e5d4",
-      "reason": "length 42 outside 60-220",
-      "offered": "We had fun with all the interactive parts."
-    },
-    {
       "id": "tripadvisor-2026-10-26-94adbb44",
       "reason": "length 246 outside 60-220",
       "offered": "The library is located within Theodore Roosevelt National Park in Medora, North Dakota, so first you drive through the national park, enjoy the bison, prairie d"
@@ -116,43 +111,43 @@
   "cut_by_critic_last_run": [
     {
       "quote": "It was informative, interactive, fun, wonderful greeters, everything was perfect!",
-      "reason": "Mentions 'wonderful greeters' which names staff members."
+      "reason": "Contains 'everything was perfect!' which is generic praise and could describe any similar venue."
     },
     {
       "quote": "My entry time was at 1:30pm on a Saturday, and I stayed inside until 4:10pm, then explored the rooftop gardens and trail, and the boardwalk trail.",
-      "reason": "Mentions specific entry time and duration of visit, which is akin to registration or timing details."
+      "reason": "Mentions entry time and duration of visit, which relates to registration or timing details."
     },
     {
       "quote": "The displayed are all explained and many are inter active with the viewer.",
-      "reason": "Contains a spelling error: 'displayed' instead of 'displays' and 'inter active' should be 'interactive'."
+      "reason": "Contains a spelling error: 'displayed' instead of 'displays' and 'inter active' instead of 'interactive'."
     },
     {
       "quote": "We especially enjoyed the computer generated hollow gram of TR that U could as him questions and he would reply !",
-      "reason": "Contains typos: 'hollow gram' should be 'hologram', 'U' should be 'you'."
+      "reason": "Mentions 'computer generated hollow gram' with spelling errors and informal language ('U')."
     },
     {
       "quote": "My favorite spot in the museum was visiting Teddy in his office and asking him questions!",
-      "reason": "Mentions asking questions to 'Teddy' which is a staff member or character name."
+      "reason": "Mentions 'visiting Teddy in his office' which names a staff member or persona, disallowed."
     },
     {
-      "quote": "Full of lots of information as well as artifacts, interactive activities that seem to appeal to adults and kids, and a good restaurant for lunch or a snack while you are there.",
-      "reason": "Mentions a restaurant on site, which is not allowed."
+      "quote": "Kids and adults had so much fun. We could have spent another 2 hours there if we wanted!",
+      "reason": "Mentions duration of visit ('another 2 hours'), which relates to timing and visit length."
     },
     {
       "quote": "So many families and school kids were there to absorb and participate since teacher conferences were going on in area districts.",
-      "reason": "Mentions external events (teacher conferences) unrelated to the library experience."
+      "reason": "Mentions school kids and teacher conferences, which is not relevant to the library experience itself and may confuse readers."
     },
     {
       "quote": "Artificial intelligence Roosevelt exhibit lets you ask him questions and makes photos of you in the time period.",
-      "reason": "Mentions photos of visitors, which is disallowed."
+      "reason": "Mentions making photos of visitors, which is disallowed."
     },
     {
       "quote": "LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
-      "reason": "Contains multiple spelling errors and mentions photos of visitors."
+      "reason": "Contains spelling errors ('TOGRAPHY', 'EXCIBITS') and mentions making photos of visitors."
     },
     {
       "quote": "Truly, one of the most complete National Park experiences obe could have.",
-      "reason": "Contains a spelling error ('obe' instead of 'one')."
+      "reason": "Contains a typo ('obe' instead of 'one')."
     }
   ],
   "quotes": [
