@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "entity": "Salt+Scoria",
   "excluded_from_windows": {
     "count": 0,
@@ -26,11 +26,11 @@
     "year": 2026,
     "range": [
       "2026-01-01",
-      "2026-12-10"
+      "2026-12-11"
     ],
     "prior_range": [
       "2025-01-01",
-      "2025-12-10"
+      "2025-12-11"
     ],
     "current": {
       "count": 34,
@@ -124,12 +124,12 @@
     "7": {
       "days": 7,
       "range": [
-        "2026-12-04",
-        "2026-12-10"
+        "2026-12-05",
+        "2026-12-11"
       ],
       "prior_range": [
-        "2026-11-27",
-        "2026-12-03"
+        "2026-11-28",
+        "2026-12-04"
       ],
       "current": {
         "count": 0,
@@ -198,12 +198,12 @@
     "30": {
       "days": 30,
       "range": [
-        "2026-11-11",
-        "2026-12-10"
+        "2026-11-12",
+        "2026-12-11"
       ],
       "prior_range": [
-        "2026-10-12",
-        "2026-11-10"
+        "2026-10-13",
+        "2026-11-11"
       ],
       "current": {
         "count": 2,
@@ -290,12 +290,12 @@
     "60": {
       "days": 60,
       "range": [
-        "2026-10-12",
-        "2026-12-10"
+        "2026-10-13",
+        "2026-12-11"
       ],
       "prior_range": [
-        "2026-08-13",
-        "2026-10-11"
+        "2026-08-14",
+        "2026-10-12"
       ],
       "current": {
         "count": 6,
@@ -418,12 +418,12 @@
     "90": {
       "days": 90,
       "range": [
-        "2026-09-12",
-        "2026-12-10"
+        "2026-09-13",
+        "2026-12-11"
       ],
       "prior_range": [
-        "2026-06-14",
-        "2026-09-11"
+        "2026-06-15",
+        "2026-09-12"
       ],
       "current": {
         "count": 9,
@@ -570,19 +570,12 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aRlEwVTRRME5ZVW1aZldXaG1XV052VEhoTGVWRRAB!2m1!1s0x0:0x58873ad1e72324d6!3m1!1s2@1:CAIQACodChtycF9oOnZFQ0U4Q0NYUmZfWWhmWWNvTHhLeVE%7C%7C?hl=en-US",
       "tier": "critical",
       "sla_days": 1,
-      "age_days": 9,
-      "overdue_by": 8
+      "age_days": 10,
+      "overdue_by": 9
     }
   ],
   "closed_without_reply": [],
   "series": [
-    {
-      "date": "2026-06-13",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": null,
-      "trailing_30_count": 0
-    },
     {
       "date": "2026-06-14",
       "count": 0,
@@ -1842,6 +1835,13 @@
       "average": null,
       "trailing_30_average": 3.0,
       "trailing_30_count": 3
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 3.5,
+      "trailing_30_count": 2
     }
   ],
   "sla": {
