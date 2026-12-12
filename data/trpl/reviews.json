@@ -2,8 +2,59 @@
   "schema_version": "1.0",
   "entity": "Theodore Roosevelt Presidential Library",
   "address": "3410 Chateau Rd, Medora, ND 58645",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "reviews": [
+    {
+      "id": "tripadvisor-2026-12-12-30dee7bb",
+      "source": "tripadvisor",
+      "date": "2026-12-12",
+      "visit_period": null,
+      "rating": 5,
+      "recommends": null,
+      "tone": 2,
+      "author": "Julie W",
+      "author_location": null,
+      "trip_type": "couples",
+      "title": "Week day getaway",
+      "text": "Great library.  TR is one of my favorite Presidents.  Learned a couple new things.  Took advantage of interacting exhibits and saw a couple short reels and stories.",
+      "text_complete": true,
+      "themes": [
+        "interactive_exhibits",
+        "interpretation"
+      ],
+      "sentiment": "positive",
+      "unmatched": null,
+      "responded": false,
+      "response_text": null,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g60973-d34391224-r1088533104-Theodore_Roosevelt_Presidential_Library-Medora_North_Dakota.html",
+      "collected_at": "2026-12-12",
+      "platform_id": "1088533104",
+      "analysis_source": "model"
+    },
+    {
+      "id": "google-2026-12-11-c3e7e220",
+      "source": "google",
+      "date": "2026-12-11",
+      "visit_period": null,
+      "rating": 5,
+      "recommends": null,
+      "tone": 0,
+      "author": "Julie McGrath",
+      "author_location": null,
+      "trip_type": null,
+      "title": null,
+      "text": "",
+      "text_complete": true,
+      "themes": [],
+      "sentiment": "mixed",
+      "unmatched": null,
+      "responded": false,
+      "response_text": null,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tvNGIwNHhiM1pXTFU5SGRGOWpkVzVGUmtseVpXYxAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOko4b04xb3ZWLU9HdF9jdW5FRklyZWc%7C%7C?hl=en-US",
+      "collected_at": "2026-12-12",
+      "platform_id": "Ci9DQUlRQUNvZENodHljRjlvT2tvNGIwNHhiM1pXTFU5SGRGOWpkVzVGUmtseVpXYxAB",
+      "analysis_source": "model"
+    },
     {
       "id": "tripadvisor-2026-12-09-e57d452b",
       "source": "tripadvisor",
@@ -26892,5 +26943,5 @@
       "unmatched": null
     }
   ],
-  "last_reply_refresh": "2026-12-05"
+  "last_reply_refresh": "2026-12-12"
 }
