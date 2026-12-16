@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "note": "Curated pull quotes for the public widget. Every quote is a verbatim substring of the review it came from — see collector/pullquotes.py. Remove one by deleting its object and running --rebuild.",
   "rejected_last_run": [
     {
@@ -21,11 +21,6 @@
       "id": "google-2026-11-14-5a307000",
       "reason": "length 53 outside 60-220",
       "offered": "Loved the variety of ways Theodores history was told."
-    },
-    {
-      "id": "google-2026-11-13-2c3af695",
-      "reason": "length 32 outside 60-220",
-      "offered": "4 hr visit to see and do it all."
     },
     {
       "id": "google-2026-11-11-177ce935",
@@ -53,11 +48,6 @@
       "offered": "the scenery surrounding the library is stunning."
     },
     {
-      "id": "google-2026-10-29-f935e5d4",
-      "reason": "length 42 outside 60-220",
-      "offered": "We had fun with all the interactive parts."
-    },
-    {
       "id": "tripadvisor-2026-10-27-a0720237",
       "reason": "length 37 outside 60-220",
       "offered": "Very interactive for adults and kids."
@@ -73,14 +63,19 @@
       "offered": "Lots to see.  Plenty of interactive for adults and kids."
     },
     {
+      "id": "google-2026-10-25-5f08054c",
+      "reason": "length 33 outside 60-220",
+      "offered": "This one is the best one ever!!!!"
+    },
+    {
       "id": "google-2026-10-24-8c429bf2",
       "reason": "length 34 outside 60-220",
       "offered": "so beautiful and very educational."
     },
     {
       "id": "google-2026-10-24-68a1b42c",
-      "reason": "length 53 outside 60-220",
-      "offered": "The flow was well planned and kids will not be bored."
+      "reason": "length 49 outside 60-220",
+      "offered": "flow was well planned and kids will not be bored."
     },
     {
       "id": "google-2026-10-15-b22a1421",
@@ -101,15 +96,19 @@
   "cut_by_critic_last_run": [
     {
       "quote": "the ai interaction was a cool addition and the handful of original items they had were stretched throughout the museum.",
-      "reason": "Contains a minor grammatical error: 'the ai interaction' should be capitalized as 'The AI interaction'."
+      "reason": "Contains a spelling error: 'interactments' should be 'interactives' or similar."
     },
     {
-      "quote": "Not your typical Library you have interaction with some of the exhibits.",
-      "reason": "Contains a grammatical error: sentence lacks capitalization at the start."
+      "quote": "4 hr visit to see and do it all. Loved all the interactments",
+      "reason": "Contains a spelling error: 'interactments' is not a correct word."
+    },
+    {
+      "quote": "It was informative, interactive, fun, wonderful greeters, everything was perfect!",
+      "reason": "Mentions 'wonderful greeters' which names staff members."
     },
     {
       "quote": "My entry time was at 1:30pm on a Saturday, and I stayed inside until 4:10pm, then explored the rooftop gardens and trail, and the boardwalk trail.",
-      "reason": "Mentions entry time and duration of visit, which relates to registration/time specifics."
+      "reason": "Mentions entry time and duration of visit, which relates to registration/time."
     },
     {
       "quote": "The displayed are all explained and many are inter active with the viewer.",
@@ -117,23 +116,39 @@
     },
     {
       "quote": "We especially enjoyed the computer generated hollow gram of TR that U could as him questions and he would reply !",
-      "reason": "Contains informal language and spelling errors: 'hollow gram' should be 'hologram', 'U' should be 'you'."
+      "reason": "Mentions a specific exhibit in a way that is somewhat unclear and contains informal language ('U')."
     },
     {
-      "quote": "Looks like they are trying to add more walking paths around the building also.",
-      "reason": "Mentions ongoing additions (walking paths), which is not suitable for promotional copy."
+      "quote": "full of lots of information as well as artifacts, interactive activities that seem to appeal to adults and kids, and a good restaurant for lunch or a snack while you are there.",
+      "reason": "Mentions a restaurant which is not allowed."
+    },
+    {
+      "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
+      "reason": "Mentions 'featuring their own faces' which implies photos of visitors, not allowed."
+    },
+    {
+      "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
+      "reason": "Mentions 'featuring their own faces' which implies photos of visitors, not allowed."
     },
     {
       "quote": "So many families and school kids were there to absorb and participate since teacher conferences were going on in area districts.",
-      "reason": "Mentions external event (teacher conferences), which is not relevant promotional content."
+      "reason": "Mentions school kids and teacher conferences, which is context not suitable for a standalone quote."
     },
     {
       "quote": "Artificial intelligence Roosevelt exhibit lets you ask him questions and makes photos of you in the time period.",
-      "reason": "Mentions photos of visitors, which is not allowed."
+      "reason": "Mentions photographs of visitors, which is not allowed."
     },
     {
-      "quote": "IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
-      "reason": "Contains spelling error ('EXCIBITS') and all caps, not suitable."
+      "quote": "LOVED HOW THEY DESIGNED THE BUILDING INTO THE SURROUNDING TOGRAPHY, IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
+      "reason": "Contains spelling errors ('TOGRAPHY', 'EXCIBITS') and all caps."
+    },
+    {
+      "quote": "We spent about 3 and 1/2 hours there and still didn't see it all.",
+      "reason": "Generic praise about time spent, not specific enough to encourage a visit."
+    },
+    {
+      "quote": "You can easily spend 4 hours inside this place looking at everything, and walking the loop outside.",
+      "reason": "Generic praise about time spent and walking outside, not specific enough."
     },
     {
       "quote": "Truly, one of the most complete National Park experiences obe could have.",
