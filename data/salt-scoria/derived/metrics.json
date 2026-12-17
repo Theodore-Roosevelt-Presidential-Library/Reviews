@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "entity": "Salt+Scoria",
   "excluded_from_windows": {
     "count": 0,
@@ -26,11 +26,11 @@
     "year": 2026,
     "range": [
       "2026-01-01",
-      "2026-12-16"
+      "2026-12-17"
     ],
     "prior_range": [
       "2025-01-01",
-      "2025-12-16"
+      "2025-12-17"
     ],
     "current": {
       "count": 34,
@@ -124,12 +124,12 @@
     "7": {
       "days": 7,
       "range": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ],
       "prior_range": [
-        "2026-12-03",
-        "2026-12-09"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "current": {
         "count": 0,
@@ -150,31 +150,25 @@
         "unanswered": 0
       },
       "prior": {
-        "count": 1,
-        "rated_count": 1,
-        "average": 5.0,
+        "count": 0,
+        "rated_count": 0,
+        "average": null,
         "distribution": {
           "1": 0,
           "2": 0,
           "3": 0,
           "4": 0,
-          "5": 1
+          "5": 0
         },
-        "pct_5_star": 100.0,
-        "pct_low": 0.0,
-        "by_source": {
-          "google": 1
-        },
-        "sentiment": {
-          "positive": 1
-        },
-        "themes": {
-          "food_quality": 1
-        },
+        "pct_5_star": null,
+        "pct_low": null,
+        "by_source": {},
+        "sentiment": {},
+        "themes": {},
         "unanswered": 0
       },
       "delta": {
-        "count": -1,
+        "count": 0,
         "average": null,
         "pct_5_star": null,
         "pct_low": null
@@ -184,12 +178,12 @@
     "30": {
       "days": 30,
       "range": [
-        "2026-11-17",
-        "2026-12-16"
+        "2026-11-18",
+        "2026-12-17"
       ],
       "prior_range": [
-        "2026-10-18",
-        "2026-11-16"
+        "2026-10-19",
+        "2026-11-17"
       ],
       "current": {
         "count": 2,
@@ -276,12 +270,12 @@
     "60": {
       "days": 60,
       "range": [
-        "2026-10-18",
-        "2026-12-16"
+        "2026-10-19",
+        "2026-12-17"
       ],
       "prior_range": [
-        "2026-08-19",
-        "2026-10-17"
+        "2026-08-20",
+        "2026-10-18"
       ],
       "current": {
         "count": 6,
@@ -404,73 +398,73 @@
     "90": {
       "days": 90,
       "range": [
-        "2026-09-18",
-        "2026-12-16"
+        "2026-09-19",
+        "2026-12-17"
       ],
       "prior_range": [
-        "2026-06-20",
-        "2026-09-17"
+        "2026-06-21",
+        "2026-09-18"
       ],
       "current": {
-        "count": 8,
-        "rated_count": 8,
-        "average": 3.0,
+        "count": 7,
+        "rated_count": 7,
+        "average": 2.71,
         "distribution": {
           "1": 2,
           "2": 2,
           "3": 1,
           "4": 0,
-          "5": 3
+          "5": 2
         },
-        "pct_5_star": 37.5,
-        "pct_low": 62.5,
+        "pct_5_star": 28.6,
+        "pct_low": 71.4,
         "by_source": {
-          "google": 8
+          "google": 7
         },
         "sentiment": {
-          "positive": 3,
+          "positive": 2,
           "negative": 4,
           "positive_with_criticism": 1
         },
         "themes": {
-          "food_quality": 6,
-          "service": 3,
-          "atmosphere": 2,
+          "food_quality": 5,
+          "service": 2,
           "value": 2,
           "menu_range": 2,
-          "wait_time": 2,
-          "dietary_needs": 1
+          "atmosphere": 1,
+          "dietary_needs": 1,
+          "wait_time": 1
         },
         "unanswered": 1
       },
       "prior": {
-        "count": 26,
-        "rated_count": 26,
-        "average": 3.5,
+        "count": 27,
+        "rated_count": 27,
+        "average": 3.56,
         "distribution": {
           "1": 6,
           "2": 4,
           "3": 1,
           "4": 1,
-          "5": 14
+          "5": 15
         },
-        "pct_5_star": 53.8,
-        "pct_low": 42.3,
+        "pct_5_star": 55.6,
+        "pct_low": 40.7,
         "by_source": {
-          "google": 26
+          "google": 27
         },
         "sentiment": {
-          "positive": 15,
+          "positive": 16,
           "negative": 9,
           "positive_with_criticism": 2
         },
         "themes": {
-          "food_quality": 19,
-          "service": 6,
+          "food_quality": 20,
+          "service": 7,
           "menu_range": 6,
           "value": 6,
-          "wait_time": 2,
-          "atmosphere": 2,
+          "wait_time": 3,
+          "atmosphere": 3,
           "hours": 1,
           "dietary_needs": 1,
           "indigenous_menu": 1
@@ -478,59 +472,59 @@
         "unanswered": 0
       },
       "delta": {
-        "count": -18,
-        "average": -0.5,
-        "pct_5_star": -16.3,
-        "pct_low": 20.2
+        "count": -20,
+        "average": -0.85,
+        "pct_5_star": -27.0,
+        "pct_low": 30.7
       },
       "theme_movement": [
-        {
-          "theme": "atmosphere",
-          "current": 2,
-          "prior": 2,
-          "current_share": 25.0,
-          "prior_share": 7.7,
-          "change": 17.3
-        },
-        {
-          "theme": "wait_time",
-          "current": 2,
-          "prior": 2,
-          "current_share": 25.0,
-          "prior_share": 7.7,
-          "change": 17.3
-        },
-        {
-          "theme": "service",
-          "current": 3,
-          "prior": 6,
-          "current_share": 37.5,
-          "prior_share": 23.1,
-          "change": 14.4
-        },
-        {
-          "theme": "food_quality",
-          "current": 6,
-          "prior": 19,
-          "current_share": 75.0,
-          "prior_share": 73.1,
-          "change": 1.9
-        },
         {
           "theme": "menu_range",
           "current": 2,
           "prior": 6,
-          "current_share": 25.0,
-          "prior_share": 23.1,
-          "change": 1.9
+          "current_share": 28.6,
+          "prior_share": 22.2,
+          "change": 6.3
         },
         {
           "theme": "value",
           "current": 2,
           "prior": 6,
-          "current_share": 25.0,
-          "prior_share": 23.1,
-          "change": 1.9
+          "current_share": 28.6,
+          "prior_share": 22.2,
+          "change": 6.3
+        },
+        {
+          "theme": "atmosphere",
+          "current": 1,
+          "prior": 3,
+          "current_share": 14.3,
+          "prior_share": 11.1,
+          "change": 3.2
+        },
+        {
+          "theme": "wait_time",
+          "current": 1,
+          "prior": 3,
+          "current_share": 14.3,
+          "prior_share": 11.1,
+          "change": 3.2
+        },
+        {
+          "theme": "food_quality",
+          "current": 5,
+          "prior": 20,
+          "current_share": 71.4,
+          "prior_share": 74.1,
+          "change": -2.6
+        },
+        {
+          "theme": "service",
+          "current": 2,
+          "prior": 7,
+          "current_share": 28.6,
+          "prior_share": 25.9,
+          "change": 2.6
         }
       ]
     }
@@ -556,19 +550,12 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aRlEwVTRRME5ZVW1aZldXaG1XV052VEhoTGVWRRAB!2m1!1s0x0:0x58873ad1e72324d6!3m1!1s2@1:CAIQACodChtycF9oOnZFQ0U4Q0NYUmZfWWhmWWNvTHhLeVE%7C%7C?hl=en-US",
       "tier": "critical",
       "sla_days": 1,
-      "age_days": 15,
-      "overdue_by": 14
+      "age_days": 16,
+      "overdue_by": 15
     }
   ],
   "closed_without_reply": [],
   "series": [
-    {
-      "date": "2026-06-19",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": null,
-      "trailing_30_count": 0
-    },
     {
       "date": "2026-06-20",
       "count": 0,
@@ -1828,6 +1815,13 @@
       "average": null,
       "trailing_30_average": 3.5,
       "trailing_30_count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 3.5,
+      "trailing_30_count": 2
     }
   ],
   "sla": {
@@ -1923,9 +1917,9 @@
     },
     "90": {
       "window": "90",
-      "headline": "Ratings at 3.0 across 8 reviews — worth attention",
+      "headline": "Ratings at 2.71 across 7 reviews — worth attention",
       "paragraphs": [
-        "8 reviews in the last 90 days, down 18 on the previous 90 days. The average is down 0.5. 62.5% rated three stars or below.",
+        "7 reviews in the last 90 days, down 20 on the previous 90 days. The average is down 0.85. 71.4% rated three stars or below.",
         "Visitors are consistently praising the visit overall.",
         "No complaint appears often enough in this window to form a pattern worth acting on. Separately, 1 review is waiting on a reply and 1 is past our own service level."
       ],
@@ -1933,11 +1927,11 @@
       "actions": [],
       "notes": [],
       "stats": {
-        "count": 8,
-        "average": 3.0,
-        "count_delta": -18,
-        "average_delta": -0.5,
-        "pct_low": 62.5,
+        "count": 7,
+        "average": 2.71,
+        "count_delta": -20,
+        "average_delta": -0.85,
+        "pct_low": 71.4,
         "unanswered": 1,
         "overdue": 1
       }
