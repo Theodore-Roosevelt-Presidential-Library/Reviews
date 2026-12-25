@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "entity": "Salt+Scoria",
   "excluded_from_windows": {
     "count": 0,
@@ -26,11 +26,11 @@
     "year": 2026,
     "range": [
       "2026-01-01",
-      "2026-12-24"
+      "2026-12-25"
     ],
     "prior_range": [
       "2025-01-01",
-      "2025-12-24"
+      "2025-12-25"
     ],
     "current": {
       "count": 34,
@@ -124,12 +124,12 @@
     "7": {
       "days": 7,
       "range": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ],
       "prior_range": [
-        "2026-12-11",
-        "2026-12-17"
+        "2026-12-12",
+        "2026-12-18"
       ],
       "current": {
         "count": 0,
@@ -178,12 +178,12 @@
     "30": {
       "days": 30,
       "range": [
-        "2026-11-25",
-        "2026-12-24"
+        "2026-11-26",
+        "2026-12-25"
       ],
       "prior_range": [
-        "2026-10-26",
-        "2026-11-24"
+        "2026-10-27",
+        "2026-11-25"
       ],
       "current": {
         "count": 2,
@@ -260,12 +260,12 @@
     "60": {
       "days": 60,
       "range": [
-        "2026-10-26",
-        "2026-12-24"
+        "2026-10-27",
+        "2026-12-25"
       ],
       "prior_range": [
-        "2026-08-27",
-        "2026-10-25"
+        "2026-08-28",
+        "2026-10-26"
       ],
       "current": {
         "count": 5,
@@ -299,40 +299,40 @@
         "unanswered": 1
       },
       "prior": {
-        "count": 10,
-        "rated_count": 10,
-        "average": 4.3,
+        "count": 9,
+        "rated_count": 9,
+        "average": 4.22,
         "distribution": {
           "1": 1,
           "2": 1,
           "3": 0,
           "4": 0,
-          "5": 8
+          "5": 7
         },
-        "pct_5_star": 80.0,
-        "pct_low": 20.0,
+        "pct_5_star": 77.8,
+        "pct_low": 22.2,
         "by_source": {
-          "google": 10
+          "google": 9
         },
         "sentiment": {
           "negative": 2,
-          "positive": 8
+          "positive": 7
         },
         "themes": {
-          "food_quality": 7,
-          "menu_range": 3,
+          "food_quality": 6,
           "service": 3,
           "wait_time": 3,
           "value": 2,
-          "atmosphere": 2
+          "menu_range": 2,
+          "atmosphere": 1
         },
         "unanswered": 0
       },
       "delta": {
-        "count": -5,
-        "average": -1.7,
-        "pct_5_star": -60.0,
-        "pct_low": 60.0
+        "count": -4,
+        "average": -1.62,
+        "pct_5_star": -57.8,
+        "pct_low": 57.8
       },
       "theme_movement": [
         {
@@ -340,60 +340,52 @@
           "current": 0,
           "prior": 3,
           "current_share": 0.0,
-          "prior_share": 30.0,
-          "change": -30.0
+          "prior_share": 33.3,
+          "change": -33.3
         },
         {
           "theme": "food_quality",
           "current": 4,
-          "prior": 7,
+          "prior": 6,
           "current_share": 80.0,
-          "prior_share": 70.0,
-          "change": 10.0
-        },
-        {
-          "theme": "menu_range",
-          "current": 1,
-          "prior": 3,
-          "current_share": 20.0,
-          "prior_share": 30.0,
-          "change": -10.0
+          "prior_share": 66.7,
+          "change": 13.3
         },
         {
           "theme": "service",
           "current": 1,
           "prior": 3,
           "current_share": 20.0,
-          "prior_share": 30.0,
-          "change": -10.0
+          "prior_share": 33.3,
+          "change": -13.3
         },
         {
-          "theme": "atmosphere",
+          "theme": "menu_range",
           "current": 1,
           "prior": 2,
           "current_share": 20.0,
-          "prior_share": 20.0,
-          "change": 0.0
+          "prior_share": 22.2,
+          "change": -2.2
         },
         {
           "theme": "value",
           "current": 1,
           "prior": 2,
           "current_share": 20.0,
-          "prior_share": 20.0,
-          "change": 0.0
+          "prior_share": 22.2,
+          "change": -2.2
         }
       ]
     },
     "90": {
       "days": 90,
       "range": [
-        "2026-09-26",
-        "2026-12-24"
+        "2026-09-27",
+        "2026-12-25"
       ],
       "prior_range": [
-        "2026-06-28",
-        "2026-09-25"
+        "2026-06-29",
+        "2026-09-26"
       ],
       "current": {
         "count": 6,
@@ -539,19 +531,12 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aRlEwVTRRME5ZVW1aZldXaG1XV052VEhoTGVWRRAB!2m1!1s0x0:0x58873ad1e72324d6!3m1!1s2@1:CAIQACodChtycF9oOnZFQ0U4Q0NYUmZfWWhmWWNvTHhLeVE%7C%7C?hl=en-US",
       "tier": "critical",
       "sla_days": 1,
-      "age_days": 23,
-      "overdue_by": 22
+      "age_days": 24,
+      "overdue_by": 23
     }
   ],
   "closed_without_reply": [],
   "series": [
-    {
-      "date": "2026-06-27",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": null,
-      "trailing_30_count": 0
-    },
     {
       "date": "2026-06-28",
       "count": 0,
@@ -1811,6 +1796,13 @@
       "average": null,
       "trailing_30_average": 3.5,
       "trailing_30_count": 2
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 3.5,
+      "trailing_30_count": 2
     }
   ],
   "sla": {
@@ -1887,7 +1879,7 @@
       "window": "60",
       "headline": "Ratings at 2.6 across 5 reviews — worth attention",
       "paragraphs": [
-        "5 reviews in the last 60 days, down 5 on the previous 60 days. The average is down 1.7. 80.0% rated three stars or below.",
+        "5 reviews in the last 60 days, down 4 on the previous 60 days. The average is down 1.62. 80.0% rated three stars or below.",
         "Visitors are consistently praising the visit overall.",
         "No complaint appears often enough in this window to form a pattern worth acting on. Separately, 1 review is waiting on a reply and 1 is past our own service level."
       ],
@@ -1897,8 +1889,8 @@
       "stats": {
         "count": 5,
         "average": 2.6,
-        "count_delta": -5,
-        "average_delta": -1.7,
+        "count_delta": -4,
+        "average_delta": -1.62,
         "pct_low": 80.0,
         "unanswered": 1,
         "overdue": 1
