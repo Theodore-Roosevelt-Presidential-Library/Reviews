@@ -2,8 +2,37 @@
   "schema_version": "1.0",
   "entity": "Theodore Roosevelt Presidential Library",
   "address": "3410 Chateau Rd, Medora, ND 58645",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "reviews": [
+    {
+      "id": "tripadvisor-2026-12-25-dd64c816",
+      "source": "tripadvisor",
+      "date": "2026-12-25",
+      "visit_period": null,
+      "rating": 5,
+      "recommends": null,
+      "tone": 2,
+      "author": "Syd F",
+      "author_location": null,
+      "trip_type": "family",
+      "title": "Historical Impact",
+      "text": "For anyone who has been or has wanted to come to Medora and the Badlands. The Theodore Roosevelt Presidential library is so well designed. It incorporates the beauty of the Badlands wth the historical impact of Theodore Roosevelt. The interaction with history and the Roosevelt experience makes it a fantastic experience and something you will not forget. It is great asset of the region, the state and  our nation.",
+      "text_complete": true,
+      "themes": [
+        "architecture",
+        "landscape",
+        "interactive_exhibits",
+        "historical_balance"
+      ],
+      "sentiment": "positive",
+      "unmatched": null,
+      "responded": false,
+      "response_text": null,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g60973-d34391224-r1089963974-Theodore_Roosevelt_Presidential_Library-Medora_North_Dakota.html",
+      "collected_at": "2026-12-26",
+      "platform_id": "1089963974",
+      "analysis_source": "model"
+    },
     {
       "id": "google-2026-12-25-7b68ff02",
       "source": "google",
@@ -30,6 +59,30 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25reFVucDRRMUppU3psbVdXWnlXbmRQVTFkek5WRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOnkxUnp4Q1JiSzlmWWZyWndPU1dzNVE%7C%7C?hl=en-US",
       "collected_at": "2026-12-25",
       "platform_id": "Ci9DQUlRQUNvZENodHljRjlvT25reFVucDRRMUppU3psbVdXWnlXbmRQVTFkek5WRRAB",
+      "analysis_source": "model"
+    },
+    {
+      "id": "google-2026-12-25-5f34c029",
+      "source": "google",
+      "date": "2026-12-25",
+      "visit_period": null,
+      "rating": 5,
+      "recommends": null,
+      "tone": 0,
+      "author": "Haleybeth Blanton",
+      "author_location": null,
+      "trip_type": null,
+      "title": null,
+      "text": "",
+      "text_complete": true,
+      "themes": [],
+      "sentiment": "mixed",
+      "unmatched": null,
+      "responded": false,
+      "response_text": null,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OVk5YWnRYM1ZTUW1wbmRGQnZjWGswZW5KV1luYxAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOmNVNXZtX3VSQmpndFBvcXk0enJWYnc%7C%7C?hl=en-US",
+      "collected_at": "2026-12-26",
+      "platform_id": "Ci9DQUlRQUNvZENodHljRjlvT21OVk5YWnRYM1ZTUW1wbmRGQnZjWGswZW5KV1luYxAB",
       "analysis_source": "model"
     },
     {
@@ -27357,5 +27410,5 @@
       "unmatched": null
     }
   ],
-  "last_reply_refresh": "2026-12-19"
+  "last_reply_refresh": "2026-12-26"
 }
