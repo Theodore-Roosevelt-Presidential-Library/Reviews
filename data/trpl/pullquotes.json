@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "note": "Curated pull quotes for the public widget. Every quote is a verbatim substring of the review it came from — see collector/pullquotes.py. Remove one by deleting its object and running --rebuild.",
   "rejected_last_run": [
     {
@@ -48,11 +48,6 @@
       "offered": "the scenery surrounding the library is stunning."
     },
     {
-      "id": "tripadvisor-2026-10-27-1153661c",
-      "reason": "length 32 outside 60-220",
-      "offered": "Stayed about a total of 5 hours."
-    },
-    {
       "id": "tripadvisor-2026-10-26-94adbb44",
       "reason": "length 246 outside 60-220",
       "offered": "The library is located within Theodore Roosevelt National Park in Medora, North Dakota, so first you drive through the national park, enjoy the bison, prairie d"
@@ -73,9 +68,9 @@
       "offered": "flow was well planned and kids will not be bored."
     },
     {
-      "id": "google-2026-10-16-a49f91aa",
-      "reason": "length 46 outside 60-220",
-      "offered": "One of highlights of our trip. Very well done."
+      "id": "google-2026-10-22-dde3ca88",
+      "reason": "length 31 outside 60-220",
+      "offered": "YOU CAN ASK ROOSEVELT QUESTIONS"
     },
     {
       "id": "google-2026-10-15-b22a1421",
@@ -90,64 +85,64 @@
   ],
   "cut_by_critic_last_run": [
     {
+      "quote": "The cheesey potato and bacon soup in the restaurant  was excellent.",
+      "reason": "Mentions food in the restaurant, which is not relevant to the presidential library promotion."
+    },
+    {
       "quote": "Took advantage of interacting exhibits and saw a couple short reels and stories.",
-      "reason": "Mentions 'Took advantage' which is generic and not strongly promotional."
+      "reason": "Contains hedging language 'a couple short reels and stories' which is vague and not strongly promotional."
     },
     {
       "quote": "The ai interaction was a cool addition and the handful of original items they had were stretched throughout the museum.",
-      "reason": "Mentions 'handful of original items they had were stretched throughout' which reads as a mild reservation."
+      "reason": "Mentions 'ai interaction' and 'original items stretched throughout the museum' but contains a minor grammatical issue ('were stretched') and is somewhat vague."
     },
     {
       "quote": "Not your typical Library you have interaction with some of the exhibits.",
-      "reason": "Contains a typo: 'you have interaction' should be 'you have interaction with' or similar."
+      "reason": "Contains a grammatical error: 'Not your typical Library you have interaction with some of the exhibits.' Missing punctuation and awkward phrasing."
     },
     {
       "quote": "It was informative, interactive, fun, wonderful greeters, everything was perfect!",
-      "reason": "Mentions 'wonderful greeters' which names staff, disallowed."
+      "reason": "Mentions 'wonderful greeters' which names staff indirectly and is generic praise."
     },
     {
       "quote": "My entry time was at 1:30pm on a Saturday, and I stayed inside until 4:10pm, then explored the rooftop gardens and trail, and the boardwalk trail.",
-      "reason": "Mentions entry time and duration of visit, which is disallowed."
+      "reason": "Mentions entry time and duration of visit, which is related to registration/time and not suitable."
     },
     {
       "quote": "The displayed are all explained and many are inter active with the viewer.",
-      "reason": "Contains a typo: 'The displayed are all explained' should be 'The displays are all explained'."
+      "reason": "Contains a spelling error: 'The displayed are all explained and many are inter active' (should be 'displays' and 'interactive')."
     },
     {
       "quote": "We especially enjoyed the computer generated hollow gram of TR that U could as him questions and he would reply !",
-      "reason": "Contains typos and informal language: 'hollow gram', 'U could as him questions'."
+      "reason": "Contains multiple spelling errors and informal language: 'hollow gram' (hologram), 'U' instead of 'you', and punctuation issues."
+    },
+    {
+      "quote": "interactive activities that seem to appeal to adults and kids",
+      "reason": "Too generic and vague; could describe any similar museum."
     },
     {
       "quote": "Looks like they are trying to add more walking paths around the building also.",
-      "reason": "Mentions ongoing additions (walking paths), which is not suitable for promotional copy."
+      "reason": "Mentions future plans rather than current experience; not a usable quote."
     },
     {
       "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
-      "reason": "Mentions 'featuring their own faces' which implies photos of visitors, disallowed content."
+      "reason": "Mentions photos of visitors, which is disallowed."
     },
     {
       "quote": "The interactive exhibits were enjoyed by visitors of all ages, bringing history to life while featuring their own faces.",
-      "reason": "Mentions 'featuring their own faces' implying photos of visitors, disallowed content."
+      "reason": "Mentions photos of visitors, which is disallowed."
     },
     {
       "quote": "So many families and school kids were there to absorb and participate since teacher conferences were going on in area districts.",
-      "reason": "Mentions school kids and teacher conferences, which is too generic and not clearly promotional."
+      "reason": "Mentions school kids and teacher conferences, which is not relevant promotional content."
     },
     {
       "quote": "Artificial intelligence Roosevelt exhibit lets you ask him questions and makes photos of you in the time period.",
-      "reason": "Mentions photos of visitors, disallowed content."
-    },
-    {
-      "quote": "IMMERSIVE EXCIBITS FIRST CLASS, YOU CAN ASK ROOSEVELT QUESTIONS",
-      "reason": "Contains spelling error 'EXCIBITS' and all caps, not suitable."
-    },
-    {
-      "quote": "When you go inside, you are given a chip bracelet which links to you.  As you go through the library, you can chip in at certain locations for photos and activities.",
-      "reason": "Mentions chip bracelet linking to visitor and photos, disallowed content."
+      "reason": "Mentions photos of visitors, which is disallowed."
     },
     {
       "quote": "Truly, one of the most complete National Park experiences obe could have.",
-      "reason": "Contains typo 'obe' instead of 'one', disallowed."
+      "reason": "Contains a typo ('obe' instead of 'one') and is generic."
     }
   ],
   "quotes": [
