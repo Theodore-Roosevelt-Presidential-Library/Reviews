@@ -2,8 +2,34 @@
   "schema_version": "1.0",
   "entity": "Theodore Roosevelt Presidential Library",
   "address": "3410 Chateau Rd, Medora, ND 58645",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "reviews": [
+    {
+      "id": "tripadvisor-2027-01-01-6dbfb8a6",
+      "source": "tripadvisor",
+      "date": "2027-01-01",
+      "visit_period": null,
+      "rating": 5,
+      "recommends": null,
+      "tone": 2,
+      "author": "Mike A",
+      "author_location": null,
+      "trip_type": "solo",
+      "title": "Questions are answered at Theorode Roosevelt Presidental Library.",
+      "text": "All my questions were answered. Staff was helpful from the front door until I walked out.",
+      "text_complete": true,
+      "themes": [
+        "staff"
+      ],
+      "sentiment": "positive",
+      "unmatched": null,
+      "responded": false,
+      "response_text": null,
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g60973-d34391224-r1090753642-Theodore_Roosevelt_Presidential_Library-Medora_North_Dakota.html",
+      "collected_at": "2027-01-02",
+      "platform_id": "1090753642",
+      "analysis_source": "model"
+    },
     {
       "id": "google-2027-01-01-eae638af",
       "source": "google",
@@ -28,6 +54,33 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKb1VreEZSVmxhY0RFeVZsVTBlR041WTNSS09FRRAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOlJoUkxFRVlacDEyVlU0eGN5Y3RKOEE%7C%7C?hl=en-US",
       "collected_at": "2027-01-01",
       "platform_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKb1VreEZSVmxhY0RFeVZsVTBlR041WTNSS09FRRAB",
+      "analysis_source": "model"
+    },
+    {
+      "id": "google-2027-01-01-348acbbc",
+      "source": "google",
+      "date": "2027-01-01",
+      "visit_period": null,
+      "rating": 5,
+      "recommends": null,
+      "tone": 2,
+      "author": "Shannon Kopp",
+      "author_location": null,
+      "trip_type": null,
+      "title": null,
+      "text": "Wow! This is an amazing place. So incredibly thoughtful in layout and just overall. You feel leaving like you personally know Teddy Roosevelt and feel proud that he was our president and leader, even for a short time. I can only hope that we have leaders like him in the future.",
+      "text_complete": true,
+      "themes": [
+        "architecture",
+        "interpretation"
+      ],
+      "sentiment": "positive",
+      "unmatched": null,
+      "responded": false,
+      "response_text": null,
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xjd05tZFJXVjh5VFZkZmRVaFJVMHBqWkcxaGJHYxAB!2m1!1s0x0:0x588995e798312048!3m1!1s2@1:CAIQACodChtycF9oOlcwNmdRWV8yTVdfdUhRU0pjZG1hbGc%7C%7C?hl=en-US",
+      "collected_at": "2027-01-02",
+      "platform_id": "Ci9DQUlRQUNvZENodHljRjlvT2xjd05tZFJXVjh5VFZkZmRVaFJVMHBqWkcxaGJHYxAB",
       "analysis_source": "model"
     },
     {
@@ -27747,5 +27800,5 @@
       "unmatched": null
     }
   ],
-  "last_reply_refresh": "2026-12-26"
+  "last_reply_refresh": "2027-01-02"
 }

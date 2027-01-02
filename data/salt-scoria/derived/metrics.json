@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "entity": "Salt+Scoria",
   "excluded_from_windows": {
     "count": 0,
@@ -26,11 +26,11 @@
     "year": 2027,
     "range": [
       "2027-01-01",
-      "2027-01-01"
+      "2027-01-02"
     ],
     "prior_range": [
       "2026-01-01",
-      "2026-01-01"
+      "2026-01-02"
     ],
     "current": {
       "count": 0,
@@ -108,12 +108,12 @@
     "7": {
       "days": 7,
       "range": [
-        "2026-12-26",
-        "2027-01-01"
+        "2026-12-27",
+        "2027-01-02"
       ],
       "prior_range": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ],
       "current": {
         "count": 0,
@@ -162,58 +162,53 @@
     "30": {
       "days": 30,
       "range": [
-        "2026-12-03",
-        "2027-01-01"
+        "2026-12-04",
+        "2027-01-02"
       ],
       "prior_range": [
-        "2026-11-03",
-        "2026-12-02"
+        "2026-11-04",
+        "2026-12-03"
       ],
       "current": {
-        "count": 1,
-        "rated_count": 1,
-        "average": 5.0,
+        "count": 0,
+        "rated_count": 0,
+        "average": null,
         "distribution": {
           "1": 0,
           "2": 0,
           "3": 0,
           "4": 0,
-          "5": 1
+          "5": 0
         },
-        "pct_5_star": 100.0,
-        "pct_low": 0.0,
-        "by_source": {
-          "google": 1
-        },
-        "sentiment": {
-          "positive": 1
-        },
-        "themes": {
-          "food_quality": 1
-        },
+        "pct_5_star": null,
+        "pct_low": null,
+        "by_source": {},
+        "sentiment": {},
+        "themes": {},
         "unanswered": 0
       },
       "prior": {
-        "count": 3,
-        "rated_count": 3,
-        "average": 1.67,
+        "count": 4,
+        "rated_count": 4,
+        "average": 2.5,
         "distribution": {
           "1": 1,
           "2": 2,
           "3": 0,
           "4": 0,
-          "5": 0
+          "5": 1
         },
-        "pct_5_star": 0.0,
-        "pct_low": 100.0,
+        "pct_5_star": 25.0,
+        "pct_low": 75.0,
         "by_source": {
-          "google": 3
+          "google": 4
         },
         "sentiment": {
+          "positive": 1,
           "negative": 3
         },
         "themes": {
-          "food_quality": 2,
+          "food_quality": 3,
           "service": 1,
           "atmosphere": 1,
           "dietary_needs": 1,
@@ -222,31 +217,31 @@
         "unanswered": 1
       },
       "delta": {
-        "count": -2,
-        "average": 3.33,
-        "pct_5_star": 100.0,
-        "pct_low": -100.0
+        "count": -4,
+        "average": null,
+        "pct_5_star": null,
+        "pct_low": null
       },
       "theme_movement": [
         {
           "theme": "food_quality",
-          "current": 1,
-          "prior": 2,
-          "current_share": 100.0,
-          "prior_share": 66.7,
-          "change": 33.3
+          "current": 0,
+          "prior": 3,
+          "current_share": 0,
+          "prior_share": 75.0,
+          "change": -75.0
         }
       ]
     },
     "60": {
       "days": 60,
       "range": [
-        "2026-11-03",
-        "2027-01-01"
+        "2026-11-04",
+        "2027-01-02"
       ],
       "prior_range": [
-        "2026-09-04",
-        "2026-11-02"
+        "2026-09-05",
+        "2026-11-03"
       ],
       "current": {
         "count": 4,
@@ -360,12 +355,12 @@
     "90": {
       "days": 90,
       "range": [
-        "2026-10-04",
-        "2027-01-01"
+        "2026-10-05",
+        "2027-01-02"
       ],
       "prior_range": [
-        "2026-07-06",
-        "2026-10-03"
+        "2026-07-07",
+        "2026-10-04"
       ],
       "current": {
         "count": 6,
@@ -511,228 +506,221 @@
       "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aRlEwVTRRME5ZVW1aZldXaG1XV052VEhoTGVWRRAB!2m1!1s0x0:0x58873ad1e72324d6!3m1!1s2@1:CAIQACodChtycF9oOnZFQ0U4Q0NYUmZfWWhmWWNvTHhLeVE%7C%7C?hl=en-US",
       "tier": "critical",
       "sla_days": 1,
-      "age_days": 31,
-      "overdue_by": 30
+      "age_days": 32,
+      "overdue_by": 31
     }
   ],
   "closed_without_reply": [],
   "series": [
     {
-      "date": "2026-07-05",
-      "count": 1,
-      "average": 5.0,
-      "trailing_30_average": 5.0,
-      "trailing_30_count": 1
-    },
-    {
       "date": "2026-07-06",
       "count": 0,
       "average": null,
-      "trailing_30_average": 5.0,
-      "trailing_30_count": 1
+      "trailing_30_average": null,
+      "trailing_30_count": 0
     },
     {
       "date": "2026-07-07",
       "count": 2,
       "average": 4.0,
+      "trailing_30_average": 4.0,
+      "trailing_30_count": 2
+    },
+    {
+      "date": "2026-07-08",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 4.0,
+      "trailing_30_count": 2
+    },
+    {
+      "date": "2026-07-09",
+      "count": 1,
+      "average": 5.0,
       "trailing_30_average": 4.33,
       "trailing_30_count": 3
     },
     {
-      "date": "2026-07-08",
+      "date": "2026-07-10",
       "count": 0,
       "average": null,
       "trailing_30_average": 4.33,
       "trailing_30_count": 3
     },
     {
-      "date": "2026-07-09",
+      "date": "2026-07-11",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 4.33,
+      "trailing_30_count": 3
+    },
+    {
+      "date": "2026-07-12",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 4.33,
+      "trailing_30_count": 3
+    },
+    {
+      "date": "2026-07-13",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 4.33,
+      "trailing_30_count": 3
+    },
+    {
+      "date": "2026-07-14",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 4.33,
+      "trailing_30_count": 3
+    },
+    {
+      "date": "2026-07-15",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 4.33,
+      "trailing_30_count": 3
+    },
+    {
+      "date": "2026-07-16",
       "count": 1,
       "average": 5.0,
       "trailing_30_average": 4.5,
       "trailing_30_count": 4
     },
     {
-      "date": "2026-07-10",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": 4.5,
-      "trailing_30_count": 4
-    },
-    {
-      "date": "2026-07-11",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": 4.5,
-      "trailing_30_count": 4
-    },
-    {
-      "date": "2026-07-12",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": 4.5,
-      "trailing_30_count": 4
-    },
-    {
-      "date": "2026-07-13",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": 4.5,
-      "trailing_30_count": 4
-    },
-    {
-      "date": "2026-07-14",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": 4.5,
-      "trailing_30_count": 4
-    },
-    {
-      "date": "2026-07-15",
-      "count": 0,
-      "average": null,
-      "trailing_30_average": 4.5,
-      "trailing_30_count": 4
-    },
-    {
-      "date": "2026-07-16",
+      "date": "2026-07-17",
       "count": 1,
       "average": 5.0,
       "trailing_30_average": 4.6,
       "trailing_30_count": 5
     },
     {
-      "date": "2026-07-17",
-      "count": 1,
-      "average": 5.0,
-      "trailing_30_average": 4.67,
-      "trailing_30_count": 6
-    },
-    {
       "date": "2026-07-18",
       "count": 0,
       "average": null,
-      "trailing_30_average": 4.67,
-      "trailing_30_count": 6
+      "trailing_30_average": 4.6,
+      "trailing_30_count": 5
     },
     {
       "date": "2026-07-19",
       "count": 0,
       "average": null,
-      "trailing_30_average": 4.67,
-      "trailing_30_count": 6
+      "trailing_30_average": 4.6,
+      "trailing_30_count": 5
     },
     {
       "date": "2026-07-20",
       "count": 0,
       "average": null,
-      "trailing_30_average": 4.67,
-      "trailing_30_count": 6
+      "trailing_30_average": 4.6,
+      "trailing_30_count": 5
     },
     {
       "date": "2026-07-21",
       "count": 0,
       "average": null,
-      "trailing_30_average": 4.67,
-      "trailing_30_count": 6
+      "trailing_30_average": 4.6,
+      "trailing_30_count": 5
     },
     {
       "date": "2026-07-22",
       "count": 1,
       "average": 4.0,
-      "trailing_30_average": 4.57,
-      "trailing_30_count": 7
+      "trailing_30_average": 4.5,
+      "trailing_30_count": 6
     },
     {
       "date": "2026-07-23",
       "count": 0,
       "average": null,
-      "trailing_30_average": 4.57,
-      "trailing_30_count": 7
+      "trailing_30_average": 4.5,
+      "trailing_30_count": 6
     },
     {
       "date": "2026-07-24",
       "count": 0,
       "average": null,
-      "trailing_30_average": 4.57,
-      "trailing_30_count": 7
+      "trailing_30_average": 4.5,
+      "trailing_30_count": 6
     },
     {
       "date": "2026-07-25",
       "count": 0,
       "average": null,
-      "trailing_30_average": 4.57,
-      "trailing_30_count": 7
+      "trailing_30_average": 4.5,
+      "trailing_30_count": 6
     },
     {
       "date": "2026-07-26",
       "count": 3,
       "average": 1.33,
-      "trailing_30_average": 3.6,
-      "trailing_30_count": 10
+      "trailing_30_average": 3.44,
+      "trailing_30_count": 9
     },
     {
       "date": "2026-07-27",
       "count": 1,
       "average": 5.0,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-07-28",
       "count": 0,
       "average": null,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-07-29",
       "count": 0,
       "average": null,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-07-30",
       "count": 0,
       "average": null,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-07-31",
       "count": 0,
       "average": null,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-08-01",
       "count": 0,
       "average": null,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-08-02",
       "count": 0,
       "average": null,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-08-03",
       "count": 0,
       "average": null,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-08-04",
       "count": 0,
       "average": null,
-      "trailing_30_average": 3.73,
-      "trailing_30_count": 11
+      "trailing_30_average": 3.6,
+      "trailing_30_count": 10
     },
     {
       "date": "2026-08-05",
@@ -1783,6 +1771,13 @@
       "average": null,
       "trailing_30_average": 5.0,
       "trailing_30_count": 1
+    },
+    {
+      "date": "2027-01-02",
+      "count": 0,
+      "average": null,
+      "trailing_30_average": 5.0,
+      "trailing_30_count": 1
     }
   ],
   "sla": {
@@ -1836,24 +1831,11 @@
     },
     "30": {
       "window": "30",
-      "headline": "Ratings holding at 5.0 across 1 review",
+      "headline": "No reviews in this window",
       "paragraphs": [
-        "1 review in the last 30 days, down 2 on the previous 30 days. The average is up 3.33. 0.0% rated three stars or below.",
-        "Visitors are consistently praising the visit overall.",
-        "No complaint appears often enough in this window to form a pattern worth acting on. Separately, 1 review is waiting on a reply and 1 is past our own service level."
+        "Nothing has come in over this period. Widen the window, or check that collection ran."
       ],
-      "coverage_warning": null,
-      "actions": [],
-      "notes": [],
-      "stats": {
-        "count": 1,
-        "average": 5.0,
-        "count_delta": -2,
-        "average_delta": 3.33,
-        "pct_low": 0.0,
-        "unanswered": 1,
-        "overdue": 1
-      }
+      "actions": []
     },
     "60": {
       "window": "60",
